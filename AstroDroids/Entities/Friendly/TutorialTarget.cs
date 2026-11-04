@@ -1,14 +1,7 @@
-﻿using AstroDroids.Entities.Hostile;
-using AstroDroids.Graphics;
-using AstroDroids.Helpers;
+﻿using AstroDroids.Graphics;
 using AstroDroids.Managers;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace AstroDroids.Entities.Friendly
 {
@@ -16,7 +9,7 @@ namespace AstroDroids.Entities.Friendly
     {
         Texture2D texture;
 
-        public TutorialTarget() : base(Vector2.Zero, 20)
+        public TutorialTarget() : base(Vector2.Zero, 10)
         {
             IsNeutral = true;
             CanSpawnFirepower = false;
@@ -24,7 +17,7 @@ namespace AstroDroids.Entities.Friendly
             Score = 100;
             texture = TextureManager.Get("Tutorial/Target");
 
-            AddCircleCollider(Vector2.Zero, 16f);
+            AddCircleCollider(Vector2.Zero, 32f);
         }
 
         public override void Update(GameTime gameTime)
