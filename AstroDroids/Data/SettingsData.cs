@@ -44,7 +44,7 @@ namespace AstroDroids.Data
         public const string Magic = "adsettings";
 
         public VideoSettings Video { get; set; } = new VideoSettings();
-        public int LanguageId { get; set; } = 1;
+        public int LanguageId { get; set; } = 2;
         public float MusicVolume { get; set; } = 1f;
         public float SoundVolume { get; set; } = 1f;
         public Dictionary<GameAction, ButtonInputAction> Actions { get; set; } = new Dictionary<GameAction, ButtonInputAction>();

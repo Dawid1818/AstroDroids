@@ -58,7 +58,7 @@ namespace AstroDroids.Graphics
 
             gumProject = GumUI.Initialize(game, "GumProject/astrodroidsgum.gumj");
 
-            GumUI.LocalizationService.CurrentLanguage = 1;
+            GumUI.LocalizationService.CurrentLanguage = 2;
 
             GumUI.LoadAnimations();
 

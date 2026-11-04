@@ -59,7 +59,7 @@ namespace AstroDroids.Screens
 
         private void LanguageBtn_Click(object sender, System.EventArgs e)
         {
-            Screen.GumUI.LocalizationService.CurrentLanguage = 1;
+            Screen.GumUI.LocalizationService.CurrentLanguage = 2;
         }
 
         private void GraphicsBtn_Click(object sender, System.EventArgs e)

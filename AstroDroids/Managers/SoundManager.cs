@@ -60,10 +60,11 @@ namespace AstroDroids.Managers
 
             MonoSoundLibrary.Init(game);
 
-            string[] musicFiles = Directory.GetFiles("Content/Music", "*.ogg", SearchOption.AllDirectories);
+            //string[] musicFiles = Directory.GetFiles("Content/Music", "*.ogg", SearchOption.AllDirectories);
             string[] soundFiles = Directory.GetFiles("Content/Sounds", "*.ogg", SearchOption.AllDirectories);
 
-            int totalFiles = musicFiles.Length + soundFiles.Length;
+            //int totalFiles = musicFiles.Length + soundFiles.Length;
+            int totalFiles = soundFiles.Length;
 
             if (totalFiles == 0)
             {
@@ -84,7 +85,7 @@ namespace AstroDroids.Managers
                 }
             };
 
-            await Task.WhenAll(LoadAllSoundsAsync(soundFiles, onFileLoaded, cancellationToken), LoadAllMusicAsync(musicFiles, onFileLoaded, cancellationToken));
+            await Task.WhenAll(LoadAllSoundsAsync(soundFiles, onFileLoaded, cancellationToken));
 
             if (!cancellationToken.IsCancellationRequested)
             {

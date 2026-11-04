@@ -966,7 +966,7 @@
           "Name": "MessageBox.Visible",
           "Type": "bool",
           "SetsValue": true,
-          "ValueAsBool": true
+          "ValueAsBool": false
         },
         {
           "Name": "MessageBox.Width",

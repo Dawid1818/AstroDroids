@@ -1,5 +1,7 @@
 ﻿using AstroDroids.Coroutines;
+using AstroDroids.Gameplay;
 using AstroDroids.Graphics;
+using AstroDroids.Input;
 using AstroDroids.Managers;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -57,7 +59,11 @@ namespace AstroDroids.Scenes
             if (soundLoadTask != null && soundLoadTask.IsCompleted)
             {
                 soundLoadTask = null;
-                TransitionToScene(new MainMenuScene());
+                //TransitionToScene(new MainMenuScene());
+
+                InputSystem.EnableUIMouse();
+                GameStateManager.NewState(GameDatabase.GetMission(MissionType.Tutorial));
+                TransitionToScene(new GameScene());
             }
         }
 
