@@ -65,6 +65,7 @@ namespace AstroDroids.Gameplay
         public double speed { get; set; } = 2;
 
         public bool PauseWaves { get; set; } = false;
+        public bool ProgressOneWave { get; set; } = false;
 
         int ongoingWaves = 0;
 
@@ -174,7 +175,11 @@ namespace AstroDroids.Gameplay
                     yield return new WaitUntil(() => ongoingWaves == 0);
 
                     if (PauseWaves)
-                        yield return new WaitUntil(() => !PauseWaves);
+                    {
+                        yield return new WaitUntil(() => !PauseWaves || ProgressOneWave);
+
+                        ProgressOneWave = false;
+                    }
 
                     yield return new WaitForSeconds(nextWave.Delay);
                 }

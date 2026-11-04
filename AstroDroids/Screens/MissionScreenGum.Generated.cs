@@ -12,15 +12,20 @@ using GumRuntime;
 using RenderingLibrary.Graphics;
 using System.Linq;
 namespace AstroDroids.Screens;
+[global::Gum.DataTypes.GumElement("MissionScreenGum")]
 partial class MissionScreenGum : global::Gum.Forms.Controls.FrameworkElement
 {
+    #if UNITY_5_3_OR_NEWER && !GUM_NO_UNITY_ENGINE
+    [UnityEngine.RuntimeInitializeOnLoadMethod(UnityEngine.RuntimeInitializeLoadType.SubsystemRegistration)]
+    #else
     [System.Runtime.CompilerServices.ModuleInitializer]
+    #endif
     public static void RegisterRuntimeType()
     {
         var template = new global::Gum.Forms.VisualTemplate((vm, createForms) =>
         {
             var visual = new global::Gum.GueDeriving.ContainerRuntime();
-            var element = ObjectFinder.Self.GetElementSave("MissionScreenGum") ?? throw new System.InvalidOperationException("Could not find an element named MissionScreenGum - did you forget to load a Gum project?");
+            var element = ObjectFinder.Self.GetRequiredElementSave("MissionScreenGum");
             element.SetGraphicalUiElement(visual, RenderingLibrary.SystemManagers.Default);
             if(createForms) visual.FormsControlAsObject = new MissionScreenGum(visual);
             visual.Width = 0;
@@ -131,20 +136,20 @@ partial class MissionScreenGum : global::Gum.Forms.Controls.FrameworkElement
     {
         base.ReactToVisualChanged();
         LevelContainer = this.Visual?.GetGraphicalUiElementByName("LevelContainer") as global::Gum.GueDeriving.ContainerRuntime;
-        Level5Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<LevelCard>(this.Visual,"Level5Card");
-        Level4Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<LevelCard>(this.Visual,"Level4Card");
-        Level3Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<LevelCard>(this.Visual,"Level3Card");
-        Level2Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<LevelCard>(this.Visual,"Level2Card");
-        Level1Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<LevelCard>(this.Visual,"Level1Card");
+        Level5Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<LevelCard>(this.Visual,"Level5Card");
+        Level4Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<LevelCard>(this.Visual,"Level4Card");
+        Level3Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<LevelCard>(this.Visual,"Level3Card");
+        Level2Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<LevelCard>(this.Visual,"Level2Card");
+        Level1Card = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<LevelCard>(this.Visual,"Level1Card");
         ContainerInstance = this.Visual?.GetGraphicalUiElementByName("ContainerInstance") as global::Gum.GueDeriving.ContainerRuntime;
         ContainerInstance1 = this.Visual?.GetGraphicalUiElementByName("ContainerInstance1") as global::Gum.GueDeriving.ContainerRuntime;
-        PrevLevelBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonIconGlow>(this.Visual,"PrevLevelBtn");
+        PrevLevelBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonIconGlow>(this.Visual,"PrevLevelBtn");
         ContainerInstance2 = this.Visual?.GetGraphicalUiElementByName("ContainerInstance2") as global::Gum.GueDeriving.ContainerRuntime;
-        NextLevelBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonIconGlow>(this.Visual,"NextLevelBtn");
+        NextLevelBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonIconGlow>(this.Visual,"NextLevelBtn");
         ContainerInstance3 = this.Visual?.GetGraphicalUiElementByName("ContainerInstance3") as global::Gum.GueDeriving.ContainerRuntime;
         ContainerInstance4 = this.Visual?.GetGraphicalUiElementByName("ContainerInstance4") as global::Gum.GueDeriving.ContainerRuntime;
-        PlayBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonGlow>(this.Visual,"PlayBtn");
-        ReturnBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonGlow>(this.Visual,"ReturnBtn");
+        PlayBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonGlow>(this.Visual,"PlayBtn");
+        ReturnBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonGlow>(this.Visual,"ReturnBtn");
         Header = this.Visual?.GetGraphicalUiElementByName("Header") as global::Gum.GueDeriving.TextRuntime;
         Enter = this.Visual.GetAnimation("Enter");
         Leave = this.Visual.GetAnimation("Leave");

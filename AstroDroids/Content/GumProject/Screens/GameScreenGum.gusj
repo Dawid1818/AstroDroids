@@ -640,6 +640,95 @@
           "SetsValue": true
         },
         {
+          "Name": "HighlightOverlay.ExposeChildrenEvents",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": false
+        },
+        {
+          "Name": "HighlightOverlay.HasEvents",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": false
+        },
+        {
+          "Name": "HighlightOverlay.Height",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "HighlightOverlay.HeightUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "HighlightOverlay.IsRenderTarget",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": false
+        },
+        {
+          "Name": "HighlightOverlay.Visible",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "HighlightOverlay.Width",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "HighlightOverlay.WidthUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "HighlightOverlay.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "HighlightOverlay.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "HighlightOverlay.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "HighlightOverlay.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "HighlightOverlay.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "HighlightOverlay.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 7
+        },
+        {
+          "Name": "Level3Help.Parent",
+          "Type": "string",
+          "SetsValue": true
+        },
+        {
           "Name": "Level3Help.Visible",
           "Type": "bool",
           "SetsValue": true,
@@ -680,6 +769,120 @@
           "Type": "float",
           "SetsValue": true,
           "ValueAsFloat": 53
+        },
+        {
+          "Name": "LevelHelpLabel.DropshadowBlur",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "LevelHelpLabel.DropshadowOffsetX",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 2
+        },
+        {
+          "Name": "LevelHelpLabel.DropshadowOffsetY",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 2
+        },
+        {
+          "Name": "LevelHelpLabel.FontSize",
+          "Type": "int",
+          "SetsValue": true,
+          "ValueAsInt": 18
+        },
+        {
+          "Name": "LevelHelpLabel.HasDropshadow",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "LevelHelpLabel.HeightUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "LevelHelpLabel.HorizontalAlignment",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "LevelHelpLabel.IsBold",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "LevelHelpLabel.Parent",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "Level3Help"
+        },
+        {
+          "Name": "LevelHelpLabel.Text",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "T_OrangeBarrierHelp"
+        },
+        {
+          "Name": "LevelHelpLabel.VerticalAlignment",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "LevelHelpLabel.Width",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "LevelHelpLabel.WidthUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "LevelHelpLabel.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "LevelHelpLabel.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "LevelHelpLabel.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "LevelHelpLabel.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "LevelHelpLabel.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "LevelHelpLabel.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 7
         },
         {
           "Name": "LivesLabel.Alpha",
@@ -740,6 +943,396 @@
           "Type": "float",
           "SetsValue": true,
           "ValueAsFloat": 11
+        },
+        {
+          "Name": "MessageBox.Height",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 193
+        },
+        {
+          "Name": "MessageBox.HeightUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 4
+        },
+        {
+          "Name": "MessageBox.IsRenderTarget",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": false
+        },
+        {
+          "Name": "MessageBox.Visible",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "MessageBox.Width",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 585
+        },
+        {
+          "Name": "MessageBox.WidthUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 4
+        },
+        {
+          "Name": "MessageBox.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBox.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBox.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "MessageBox.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBox.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBox.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 7
+        },
+        {
+          "Name": "MessageBoxBG.Alpha",
+          "Type": "int",
+          "SetsValue": true,
+          "ValueAsInt": 255
+        },
+        {
+          "Name": "MessageBoxBG.ColorCategoryState",
+          "Type": "ColorCategory",
+          "SetsValue": true,
+          "ValueAsString": "Primary"
+        },
+        {
+          "Name": "MessageBoxBG.Parent",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "MessageBox"
+        },
+        {
+          "Name": "MessageBoxBG.StyleCategoryState",
+          "Type": "StyleCategory",
+          "SetsValue": true,
+          "ValueAsString": "Panel"
+        },
+        {
+          "Name": "MessageBoxButtonContainer.ChildrenLayout",
+          "Type": "ChildrenLayout",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxButtonContainer.Height",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 37
+        },
+        {
+          "Name": "MessageBoxButtonContainer.Parent",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "MessageBox"
+        },
+        {
+          "Name": "MessageBoxButtonContainer.StackSpacing",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 15
+        },
+        {
+          "Name": "MessageBoxButtonContainer.Width",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxButtonContainer.WidthUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "MessageBoxButtonContainer.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxButtonContainer.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxButtonContainer.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "MessageBoxButtonContainer.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxButtonContainer.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "MessageBoxButtonContainer.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 5
+        },
+        {
+          "Name": "MessageBoxContent.FontSize",
+          "Type": "int",
+          "SetsValue": true,
+          "ValueAsInt": 18
+        },
+        {
+          "Name": "MessageBoxContent.Height",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": -67
+        },
+        {
+          "Name": "MessageBoxContent.HeightUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "MessageBoxContent.HorizontalAlignment",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxContent.IsBold",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "MessageBoxContent.LocalizeText",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "MessageBoxContent.Parent",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "MessageBox"
+        },
+        {
+          "Name": "MessageBoxContent.Text",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "T_Tutorial1Content"
+        },
+        {
+          "Name": "MessageBoxContent.VerticalAlignment",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxContent.Width",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxContent.WidthUnits",
+          "Type": "DimensionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 2
+        },
+        {
+          "Name": "MessageBoxContent.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxContent.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxContent.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "MessageBoxContent.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": -4.5
+        },
+        {
+          "Name": "MessageBoxContent.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxContent.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 7
+        },
+        {
+          "Name": "MessageBoxOkBtn.Parent",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "MessageBoxButtonContainer"
+        },
+        {
+          "Name": "MessageBoxOkBtn.Text",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "T_Ok"
+        },
+        {
+          "Name": "MessageBoxOkBtn.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxOkBtn.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxOkBtn.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "MessageBoxOkBtn.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxOkBtn.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 0
+        },
+        {
+          "Name": "MessageBoxOkBtn.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxTitle.FontSize",
+          "Type": "int",
+          "SetsValue": true,
+          "ValueAsInt": 18
+        },
+        {
+          "Name": "MessageBoxTitle.HorizontalAlignment",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxTitle.IsBold",
+          "Type": "bool",
+          "SetsValue": true,
+          "ValueAsBool": true
+        },
+        {
+          "Name": "MessageBoxTitle.Parent",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "MessageBox"
+        },
+        {
+          "Name": "MessageBoxTitle.Text",
+          "Type": "string",
+          "SetsValue": true,
+          "ValueAsString": "T_Tutorial1Title"
+        },
+        {
+          "Name": "MessageBoxTitle.VerticalAlignment",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 0
+        },
+        {
+          "Name": "MessageBoxTitle.X",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 0
+        },
+        {
+          "Name": "MessageBoxTitle.XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "MessageBoxTitle.XUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 6
+        },
+        {
+          "Name": "MessageBoxTitle.Y",
+          "Type": "float",
+          "SetsValue": true,
+          "ValueAsFloat": 8
+        },
+        {
+          "Name": "MessageBoxTitle.YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 0
+        },
+        {
+          "Name": "MessageBoxTitle.YUnits",
+          "Type": "PositionUnitType",
+          "SetsValue": true,
+          "ValueAsInt": 1
         },
         {
           "Name": "MissionStatusContainer.ClipsChildren",
@@ -977,6 +1570,11 @@
           "Type": "bool",
           "SetsValue": true,
           "ValueAsBool": false
+        },
+        {
+          "Name": "PauseMenu.Parent",
+          "Type": "string",
+          "SetsValue": true
         },
         {
           "Name": "PauseMenu.Visible",
@@ -1690,108 +2288,6 @@
           "ValueAsInt": 7
         },
         {
-          "Name": "TextInstance1.DropshadowBlur",
-          "Type": "float",
-          "SetsValue": true,
-          "ValueAsFloat": 0
-        },
-        {
-          "Name": "TextInstance1.DropshadowOffsetX",
-          "Type": "float",
-          "SetsValue": true,
-          "ValueAsFloat": 2
-        },
-        {
-          "Name": "TextInstance1.DropshadowOffsetY",
-          "Type": "float",
-          "SetsValue": true,
-          "ValueAsFloat": 2
-        },
-        {
-          "Name": "TextInstance1.FontSize",
-          "Type": "int",
-          "SetsValue": true,
-          "ValueAsInt": 18
-        },
-        {
-          "Name": "TextInstance1.HasDropshadow",
-          "Type": "bool",
-          "SetsValue": true,
-          "ValueAsBool": true
-        },
-        {
-          "Name": "TextInstance1.HorizontalAlignment",
-          "Type": "HorizontalAlignment",
-          "SetsValue": true,
-          "ValueAsInt": 1
-        },
-        {
-          "Name": "TextInstance1.IsBold",
-          "Type": "bool",
-          "SetsValue": true,
-          "ValueAsBool": true
-        },
-        {
-          "Name": "TextInstance1.Parent",
-          "Type": "string",
-          "SetsValue": true,
-          "ValueAsString": "Level3Help"
-        },
-        {
-          "Name": "TextInstance1.Text",
-          "Type": "string",
-          "SetsValue": true,
-          "ValueAsString": "T_OrangeBarrierHelp"
-        },
-        {
-          "Name": "TextInstance1.VerticalAlignment",
-          "Type": "VerticalAlignment",
-          "SetsValue": true,
-          "ValueAsInt": 1
-        },
-        {
-          "Name": "TextInstance1.Width",
-          "Type": "float",
-          "SetsValue": true,
-          "ValueAsFloat": -433
-        },
-        {
-          "Name": "TextInstance1.X",
-          "Type": "float",
-          "SetsValue": true,
-          "ValueAsFloat": 0
-        },
-        {
-          "Name": "TextInstance1.XOrigin",
-          "Type": "HorizontalAlignment",
-          "SetsValue": true,
-          "ValueAsInt": 1
-        },
-        {
-          "Name": "TextInstance1.XUnits",
-          "Type": "PositionUnitType",
-          "SetsValue": true,
-          "ValueAsInt": 6
-        },
-        {
-          "Name": "TextInstance1.Y",
-          "Type": "float",
-          "SetsValue": true,
-          "ValueAsFloat": 0
-        },
-        {
-          "Name": "TextInstance1.YOrigin",
-          "Type": "VerticalAlignment",
-          "SetsValue": true,
-          "ValueAsInt": 1
-        },
-        {
-          "Name": "TextInstance1.YUnits",
-          "Type": "PositionUnitType",
-          "SetsValue": true,
-          "ValueAsInt": 7
-        },
-        {
           "Name": "WeaponPanel.Alpha",
           "Type": "int",
           "SetsValue": true,
@@ -2110,10 +2606,6 @@
       "BaseType": "Container"
     },
     {
-      "Name": "PauseMenu",
-      "BaseType": "Container"
-    },
-    {
       "Name": "PauseMenuBG",
       "BaseType": "NineSlice"
     },
@@ -2123,6 +2615,22 @@
     },
     {
       "Name": "ButtonContainer",
+      "BaseType": "Container"
+    },
+    {
+      "Name": "MessageBoxBG",
+      "BaseType": "NineSlice"
+    },
+    {
+      "Name": "MessageBoxTitle",
+      "BaseType": "Text"
+    },
+    {
+      "Name": "MessageBoxContent",
+      "BaseType": "Text"
+    },
+    {
+      "Name": "MessageBoxButtonContainer",
       "BaseType": "Container"
     },
     {
@@ -2136,6 +2644,18 @@
     {
       "Name": "QuitBtn",
       "BaseType": "Controls/ButtonGlow"
+    },
+    {
+      "Name": "MessageBoxOkBtn",
+      "BaseType": "Controls/ButtonGlow"
+    },
+    {
+      "Name": "MessageBox",
+      "BaseType": "Container"
+    },
+    {
+      "Name": "HighlightOverlay",
+      "BaseType": "Container"
     },
     {
       "Name": "MissionStatusLabel",
@@ -2154,7 +2674,11 @@
       "BaseType": "Container"
     },
     {
-      "Name": "TextInstance1",
+      "Name": "PauseMenu",
+      "BaseType": "Container"
+    },
+    {
+      "Name": "LevelHelpLabel",
       "BaseType": "Text"
     }
   ],

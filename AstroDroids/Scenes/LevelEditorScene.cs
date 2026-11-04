@@ -84,7 +84,7 @@ namespace AstroDroids.Scenes
             CreateNewLevel();
 
             //temporary
-            //LoadLevel("FirstBoss");
+            LoadLevel("Tutorial");
         }
 
         public void LoadLevel(string name)

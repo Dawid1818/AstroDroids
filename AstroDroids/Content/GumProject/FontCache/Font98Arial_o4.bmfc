@@ -24,18 +24,28 @@ useFixedHeight=0
 forceZero=0
 
 # output file
-outWidth=512
-outHeight=1792
+outWidth=8192
+outHeight=8192
 fontDescFormat=0
 textureFormat=png
 fourChnlPacked=0
+alphaChnl=1
+redChnl=0
+greenChnl=0
+blueChnl=0
+invA=0
+invR=0
+invG=0
+invB=0
 
 # outline
 outlineThickness=4
 
 # selected chars
-chars=32-126,160-383
+chars=32-126,160-399
 
 # output path
 outputPath=Font98Arial_o4
 
+# kernsmith extensions
+autofit=1

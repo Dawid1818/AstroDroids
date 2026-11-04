@@ -10,6 +10,7 @@
       "Screens/ControlsSettingsScreenGum/ButtonContainer",
       "Screens/GameScreenGum",
       "Screens/GameScreenGum/ScorePanel",
+      "Screens/GameScreenGum/HighlightOverlay",
       "Screens/GameScreenGum/Level3Help",
       "Screens/GraphicsSettingsScreenGum",
       "Screens/GraphicsSettingsScreenGum/ButtonContainer",
@@ -42,6 +43,7 @@
       "Components/Custom/KeyboardInputPanel",
       "Components/Custom/SliderGlow",
       "Components/Custom/SliderGlow/TrackInstance",
+      "Components/Custom/TutorialHighlight",
       "Components/Custom/VolumeComponent",
       "Components/Custom/VolumeComponent/VolumeSlider",
       "Components/Elements"

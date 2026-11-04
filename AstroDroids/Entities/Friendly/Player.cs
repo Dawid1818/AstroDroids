@@ -36,6 +36,8 @@ namespace AstroDroids.Entities.Friendly
         bool destroyed = false;
 
         public bool LockMovement { get; set; } = false;
+        public bool DisableShooting { get; set; } = false;
+        public bool DisableWeaponSwitching { get; set; } = false;
 
         float InvTime = 0f;
 

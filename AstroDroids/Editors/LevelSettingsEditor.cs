@@ -115,9 +115,9 @@ namespace AstroDroids.Editors
                     }
                     ImGui.EndCombo();
                 }
-
-                ImGui.End();
             }
+
+            ImGui.End();
         }
 
         void selectableButton(string label, bool selected, float width, float height, Action onSelect = null, Action content = null)

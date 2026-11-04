@@ -2,263 +2,543 @@
   "UserEvents": {
     "35a4a73f54888938fe153e292bc5717227e7b35295fc93f5c2f5d6260dc8910a": [
       {
-        "NewName": "Custom/LevelCard (Container).ContainerInstance",
-        "OldName": null,
-        "ElementType": "Components",
-        "EventType": 5,
-        "TimestampUtc": "2026-09-26T10:09:36.6774454Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).LockLayer",
-        "OldName": "Custom/LevelCard (Container).ContainerInstance",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:09:41.1794382Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).SpriteInstance1",
-        "OldName": null,
-        "ElementType": "Components",
-        "EventType": 5,
-        "TimestampUtc": "2026-09-26T10:09:48.7398168Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).ColoredRectangleInstance",
-        "OldName": null,
-        "ElementType": "Components",
-        "EventType": 5,
-        "TimestampUtc": "2026-09-26T10:10:36.5296355Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).PanelBG",
-        "OldName": "Custom/LevelCard (Container).BossPanelBG",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:15:40.2502474Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).LockedPreview",
-        "OldName": "Custom/LevelCard (Container).ColoredRectangleInstance",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:16:11.7794188Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).LockIcon",
-        "OldName": "Custom/LevelCard (Container).SpriteInstance1",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:16:17.6188433Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).LevelLabel",
-        "OldName": "Custom/LevelCard (Container).TextInstance",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:16:21.4360693Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).NameLabel",
-        "OldName": "Custom/LevelCard (Container).LevelLabel",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:16:23.6819166Z"
-      },
-      {
-        "NewName": "Custom/LevelCard (Container).Preview",
-        "OldName": "Custom/LevelCard (Container).SpriteInstance",
-        "ElementType": "Components",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-26T10:16:25.8236108Z"
-      },
-      {
-        "NewName": "GameScreenGum.TextInstance1",
+        "NewName": "GameScreenGum.PauseMenu1",
         "OldName": null,
         "ElementType": "Screens",
         "EventType": 5,
-        "TimestampUtc": "2026-09-27T09:20:56.2368779Z"
+        "TimestampUtc": "2026-11-03T10:14:58.0618107Z"
       },
       {
-        "NewName": "GameScreenGum.ContainerInstance",
+        "NewName": "GameScreenGum.PauseMenuBG1",
         "OldName": null,
         "ElementType": "Screens",
         "EventType": 5,
-        "TimestampUtc": "2026-09-27T09:21:01.7861611Z"
+        "TimestampUtc": "2026-11-03T10:14:58.1521278Z"
       },
       {
-        "NewName": "GameScreenGum.Level3Help",
-        "OldName": "GameScreenGum.ContainerInstance",
+        "NewName": "GameScreenGum.PausedLabel1",
+        "OldName": null,
         "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-27T09:21:21.1538732Z"
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:14:58.1980996Z"
       },
       {
-        "NewName": "GameScreenGum.Level3Help",
-        "OldName": "GameScreenGum.ContainerInstance",
+        "NewName": "GameScreenGum.ButtonContainer1",
+        "OldName": null,
         "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-27T09:21:21.1548776Z"
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:14:58.2444441Z"
       },
       {
-        "NewName": "GameScreenGum.Level3Help",
-        "OldName": "GameScreenGum.ContainerInstance",
+        "NewName": "GameScreenGum.ResumeBtn1",
+        "OldName": null,
         "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-27T09:21:21.1634218Z"
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:14:58.2906444Z"
       },
       {
-        "NewName": "GameScreenGum.Level3Help",
-        "OldName": "GameScreenGum.ContainerInstance",
+        "NewName": "GameScreenGum.SettingsBtn1",
+        "OldName": null,
         "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-27T09:21:21.1730914Z"
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:14:58.3452903Z"
       },
       {
-        "NewName": "GameScreenGum.Level3Help",
-        "OldName": "GameScreenGum.ContainerInstance",
+        "NewName": "GameScreenGum.QuitBtn1",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:14:58.3897364Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBox",
+        "OldName": "GameScreenGum.PauseMenu1",
         "ElementType": "Screens",
         "EventType": 7,
-        "TimestampUtc": "2026-09-27T09:21:21.1797229Z"
+        "TimestampUtc": "2026-11-03T10:15:37.7720137Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBox",
+        "OldName": "GameScreenGum.PauseMenu1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:15:37.7736424Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBox",
+        "OldName": "GameScreenGum.PauseMenu1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:15:37.7811929Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBox",
+        "OldName": "GameScreenGum.PauseMenu1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:15:37.7884613Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBox",
+        "OldName": "GameScreenGum.PauseMenu1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:15:37.7953696Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxBG",
+        "OldName": "GameScreenGum.PauseMenuBG1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:21.6992735Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxBG",
+        "OldName": "GameScreenGum.PauseMenuBG1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:21.7002466Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxBG",
+        "OldName": "GameScreenGum.PauseMenuBG1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:21.7107111Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxBG",
+        "OldName": "GameScreenGum.PauseMenuBG1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:21.7197936Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxBG",
+        "OldName": "GameScreenGum.PauseMenuBG1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:21.7290115Z"
       },
       {
         "NewName": null,
-        "OldName": "HighscoreScreenGum.Controls/ButtonGlow ReturnBtn in HighscoreScreenGum",
+        "OldName": "GameScreenGum.Controls/ButtonGlow SettingsBtn1 in GameScreenGum",
         "ElementType": "Screens",
         "EventType": 6,
-        "TimestampUtc": "2026-09-29T08:17:41.8678855Z"
+        "TimestampUtc": "2026-11-03T10:16:31.7957508Z"
       },
       {
-        "NewName": "Custom/HorizontalList1",
+        "NewName": null,
+        "OldName": "GameScreenGum.Controls/ButtonGlow QuitBtn1 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T10:16:32.9369536Z"
+      },
+      {
+        "NewName": "GameScreenGum.OkBtn",
+        "OldName": "GameScreenGum.ResumeBtn1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:35.0184028Z"
+      },
+      {
+        "NewName": "GameScreenGum.OkBtn",
+        "OldName": "GameScreenGum.ResumeBtn1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:35.0197115Z"
+      },
+      {
+        "NewName": "GameScreenGum.OkBtn",
+        "OldName": "GameScreenGum.ResumeBtn1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:35.0304061Z"
+      },
+      {
+        "NewName": "GameScreenGum.OkBtn",
+        "OldName": "GameScreenGum.ResumeBtn1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:35.0390724Z"
+      },
+      {
+        "NewName": "GameScreenGum.OkBtn",
+        "OldName": "GameScreenGum.ResumeBtn1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:16:35.0480393Z"
+      },
+      {
+        "NewName": "GameScreenGum.PausedLabel2",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:18:19.2257391Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "GameScreenGum.Text PausedLabel2 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T10:18:25.9550156Z"
+      },
+      {
+        "NewName": "GameScreenGum.ScoreLabel1",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:19:10.1741395Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "GameScreenGum.Text ScoreLabel1 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T10:19:15.9224374Z"
+      },
+      {
+        "NewName": "GameScreenGum.PausedLabel2",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T10:19:22.162656Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxTitle",
+        "OldName": "GameScreenGum.PausedLabel1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:17.2710498Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxTitle",
+        "OldName": "GameScreenGum.PausedLabel1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:17.272227Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxTitle",
+        "OldName": "GameScreenGum.PausedLabel1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:17.2806961Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxTitle",
+        "OldName": "GameScreenGum.PausedLabel1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:17.2886388Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxTitle",
+        "OldName": "GameScreenGum.PausedLabel1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:17.29607Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxContent",
+        "OldName": "GameScreenGum.PausedLabel2",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:20.1608781Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxContent",
+        "OldName": "GameScreenGum.PausedLabel2",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:20.1621262Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxContent",
+        "OldName": "GameScreenGum.PausedLabel2",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:20.1744209Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxContent",
+        "OldName": "GameScreenGum.PausedLabel2",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:20.1832646Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxContent",
+        "OldName": "GameScreenGum.PausedLabel2",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:20.1933451Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxButtonContainer",
+        "OldName": "GameScreenGum.ButtonContainer1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:24.7683012Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxButtonContainer",
+        "OldName": "GameScreenGum.ButtonContainer1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:24.7694553Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxButtonContainer",
+        "OldName": "GameScreenGum.ButtonContainer1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:24.7783467Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxButtonContainer",
+        "OldName": "GameScreenGum.ButtonContainer1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:24.7873105Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxButtonContainer",
+        "OldName": "GameScreenGum.ButtonContainer1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:34:24.7954154Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxOkBtn",
+        "OldName": "GameScreenGum.OkBtn",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:36:55.4012405Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxOkBtn",
+        "OldName": "GameScreenGum.OkBtn",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:36:55.4021722Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxOkBtn",
+        "OldName": "GameScreenGum.OkBtn",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:36:55.4131574Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxOkBtn",
+        "OldName": "GameScreenGum.OkBtn",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:36:55.4211377Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxOkBtn",
+        "OldName": "GameScreenGum.OkBtn",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T10:36:55.4318071Z"
+      },
+      {
+        "NewName": "Custom/LevelCard1",
         "OldName": null,
         "ElementType": "Components",
         "EventType": 0,
-        "TimestampUtc": "2026-09-29T08:24:32.9888722Z"
+        "TimestampUtc": "2026-11-03T11:43:48.2273143Z"
       },
       {
-        "NewName": "Custom/KeyboardInputPanel",
-        "OldName": "Custom/HorizontalList1",
+        "NewName": "Custom/TutorialHighlight",
+        "OldName": "Custom/LevelCard1",
         "ElementType": "Components",
         "EventType": 2,
-        "TimestampUtc": "2026-09-29T08:24:49.0716602Z"
-      },
-      {
-        "NewName": "KeyboardInputPanelCategory",
-        "OldName": "HorizontaListCategory",
-        "ElementType": "Components",
-        "EventType": 4,
-        "TimestampUtc": "2026-09-29T08:28:03.7636373Z"
+        "TimestampUtc": "2026-11-03T11:44:05.5472479Z"
       },
       {
         "NewName": null,
-        "OldName": "Custom/KeyboardInputPanel (Container).Text LeftLabel in Custom/KeyboardInputPanel (Container)",
+        "OldName": "Custom/TutorialHighlight (Container).Sprite Preview in Custom/TutorialHighlight (Container)",
         "ElementType": "Components",
         "EventType": 6,
-        "TimestampUtc": "2026-09-29T08:28:45.0757271Z"
+        "TimestampUtc": "2026-11-03T11:44:10.1225252Z"
       },
       {
         "NewName": null,
-        "OldName": "Custom/KeyboardInputPanel (Container).Elements/Icon2 RightArrowIcon in Custom/KeyboardInputPanel (Container)",
+        "OldName": "Custom/TutorialHighlight (Container).Text NameLabel in Custom/TutorialHighlight (Container)",
         "ElementType": "Components",
         "EventType": 6,
-        "TimestampUtc": "2026-09-29T08:28:50.0057859Z"
+        "TimestampUtc": "2026-11-03T11:44:11.9644468Z"
       },
       {
         "NewName": null,
-        "OldName": "Custom/KeyboardInputPanel (Container).Elements/Icon2 LeftArrowIcon in Custom/KeyboardInputPanel (Container)",
+        "OldName": "Custom/TutorialHighlight (Container).Container LockLayer in Custom/TutorialHighlight (Container)",
         "ElementType": "Components",
         "EventType": 6,
-        "TimestampUtc": "2026-09-29T08:28:50.0081684Z"
+        "TimestampUtc": "2026-11-03T11:44:14.6310409Z"
       },
       {
-        "NewName": "HighscoreScreenGum.KeyboardInputPanelInstance",
+        "NewName": null,
+        "OldName": "Custom/TutorialHighlight (Container).ColoredRectangle LockedPreview in Custom/TutorialHighlight (Container)",
+        "ElementType": "Components",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T11:44:17.8353106Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "Custom/TutorialHighlight (Container).Sprite LockIcon in Custom/TutorialHighlight (Container)",
+        "ElementType": "Components",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T11:44:18.991257Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxBG1",
         "OldName": null,
         "ElementType": "Screens",
         "EventType": 5,
-        "TimestampUtc": "2026-09-29T08:29:40.5451332Z"
+        "TimestampUtc": "2026-11-03T11:50:50.5154045Z"
       },
       {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4509403Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4518912Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4603736Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4670733Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4734287Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4800011Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4872971Z"
-      },
-      {
-        "NewName": "HighscoreScreenGum.GlowInputPanel",
-        "OldName": "HighscoreScreenGum.KeyboardInputPanelInstance",
-        "ElementType": "Screens",
-        "EventType": 7,
-        "TimestampUtc": "2026-09-29T08:49:15.4943952Z"
-      },
-      {
-        "NewName": "AudioSettingsScreenGum1",
+        "NewName": "GameScreenGum.MessageBoxTitle1",
         "OldName": null,
         "ElementType": "Screens",
-        "EventType": 0,
-        "TimestampUtc": "2026-10-02T09:41:47.048279Z"
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T11:50:50.6036613Z"
       },
       {
-        "NewName": "MouseSettingsScreenGum",
-        "OldName": "AudioSettingsScreenGum1",
+        "NewName": "GameScreenGum.MessageBoxContent1",
+        "OldName": null,
         "ElementType": "Screens",
-        "EventType": 2,
-        "TimestampUtc": "2026-10-02T09:41:53.6897793Z"
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T11:50:50.652184Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxButtonContainer1",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T11:50:50.7026935Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBoxOkBtn1",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T11:50:50.7508709Z"
+      },
+      {
+        "NewName": "GameScreenGum.MessageBox1",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-03T11:50:50.8101998Z"
+      },
+      {
+        "NewName": "GameScreenGum.HighlightOverlay",
+        "OldName": "GameScreenGum.MessageBox1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T11:50:59.8926535Z"
+      },
+      {
+        "NewName": "GameScreenGum.HighlightOverlay",
+        "OldName": "GameScreenGum.MessageBox1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T11:50:59.8939842Z"
+      },
+      {
+        "NewName": "GameScreenGum.HighlightOverlay",
+        "OldName": "GameScreenGum.MessageBox1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T11:50:59.906493Z"
+      },
+      {
+        "NewName": "GameScreenGum.HighlightOverlay",
+        "OldName": "GameScreenGum.MessageBox1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T11:50:59.9136466Z"
+      },
+      {
+        "NewName": "GameScreenGum.HighlightOverlay",
+        "OldName": "GameScreenGum.MessageBox1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T11:50:59.9219511Z"
       },
       {
         "NewName": null,
-        "OldName": "MouseSettingsScreenGum.Custom/VolumeComponent SoundEffectsVolumeControl in MouseSettingsScreenGum",
+        "OldName": "GameScreenGum.NineSlice MessageBoxBG1 in GameScreenGum",
         "ElementType": "Screens",
         "EventType": 6,
-        "TimestampUtc": "2026-10-02T09:45:10.0749117Z"
+        "TimestampUtc": "2026-11-03T11:51:10.5722414Z"
       },
       {
-        "NewName": "MouseSettingsScreenGum.MouseSensitivitySlider",
-        "OldName": "MouseSettingsScreenGum.MusicVolumeControl",
+        "NewName": null,
+        "OldName": "GameScreenGum.Text MessageBoxTitle1 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T11:51:10.5731395Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "GameScreenGum.Text MessageBoxContent1 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T11:51:10.5811099Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "GameScreenGum.Container MessageBoxButtonContainer1 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T11:51:10.5889235Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "GameScreenGum.Controls/ButtonGlow MessageBoxOkBtn1 in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-03T11:51:10.5964384Z"
+      },
+      {
+        "NewName": "GameScreenGum.LevelHelpLabel",
+        "OldName": "GameScreenGum.TextInstance1",
         "ElementType": "Screens",
         "EventType": 7,
-        "TimestampUtc": "2026-10-02T09:46:17.761314Z"
+        "TimestampUtc": "2026-11-03T12:07:10.1512361Z"
+      },
+      {
+        "NewName": "GameScreenGum.LevelHelpLabel",
+        "OldName": "GameScreenGum.TextInstance1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T12:07:10.1596914Z"
+      },
+      {
+        "NewName": "GameScreenGum.LevelHelpLabel",
+        "OldName": "GameScreenGum.TextInstance1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T12:07:10.1666723Z"
+      },
+      {
+        "NewName": "GameScreenGum.LevelHelpLabel",
+        "OldName": "GameScreenGum.TextInstance1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T12:07:10.1748018Z"
+      },
+      {
+        "NewName": "GameScreenGum.LevelHelpLabel",
+        "OldName": "GameScreenGum.TextInstance1",
+        "ElementType": "Screens",
+        "EventType": 7,
+        "TimestampUtc": "2026-11-03T12:07:10.1820982Z"
       }
     ]
   }

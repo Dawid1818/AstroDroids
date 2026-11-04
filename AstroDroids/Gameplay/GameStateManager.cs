@@ -69,7 +69,7 @@ namespace AstroDroids.Gameplay
 
         public static void UpdateCurrentWeapon(Player player, GameTime gameTime)
         {
-            if (InputSystem.IsActionDown(GameAction.NextWeapon) || InputSystem.GetRMBDown())
+            if (!player.DisableWeaponSwitching && (InputSystem.IsActionDown(GameAction.NextWeapon) || InputSystem.GetRMBDown()))
             {
                 SoundManager.PlaySound("WeaponChange");
                 SelectNextWeapon();
@@ -77,7 +77,9 @@ namespace AstroDroids.Gameplay
 
             if (CurrentMissionProgress.CurrentWeapon < 0 || CurrentMissionProgress.CurrentWeapon > Weapons.Count - 1)
                 return;
-            Weapons[CurrentMissionProgress.CurrentWeapon].Update(player, gameTime);
+
+            if(!player.DisableShooting)
+                Weapons[CurrentMissionProgress.CurrentWeapon].Update(player, gameTime);
         }
 
         public static void DrawCurrentWeapon(Player player, GameTime gameTime)

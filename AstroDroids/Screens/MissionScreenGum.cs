@@ -50,10 +50,15 @@ namespace AstroDroids.Screens
             GamepadNavigationMode = Gum.Forms.Controls.GamepadNavigationMode.Spatial;
 
             Level1Card.NameLabel.Text = "T_Level1";
+            Level1Card.Preview.Texture = TextureManager.Get("Level Previews/Level1");
             Level2Card.NameLabel.Text = "T_Level2";
+            Level2Card.Preview.Texture = TextureManager.Get("Level Previews/Level2");
             Level3Card.NameLabel.Text = "T_Level3";
+            Level3Card.Preview.Texture = TextureManager.Get("Level Previews/Level3");
             Level4Card.NameLabel.Text = "T_Level4";
+            Level4Card.Preview.Texture = TextureManager.Get("Level Previews/Level4");
             Level5Card.NameLabel.Text = "T_Level5";
+            Level5Card.Preview.Texture = TextureManager.Get("Level Previews/Level5");
 
             cards.Add(Level1Card);
             cards.Add(Level2Card);

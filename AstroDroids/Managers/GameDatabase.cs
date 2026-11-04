@@ -1,4 +1,5 @@
 ﻿using AstroDroids.Entities;
+using AstroDroids.Entities.Friendly;
 using AstroDroids.Entities.Hostile;
 using AstroDroids.Entities.Hostile.Bosses;
 using AstroDroids.Gameplay;
@@ -48,10 +49,12 @@ namespace AstroDroids.Managers
             RegisterEnemy(17, typeof(Shielder), typeof(ShielderSpawnData));
             RegisterEnemy(18, typeof(OrbTurret), typeof(OrbTurretSpawnData));
             RegisterEnemy(19, typeof(MineDeployer), typeof(DefaultSpawnData));
+            RegisterEnemy(20, typeof(TutorialTarget), typeof(DefaultSpawnData));
 
             RegisterEventHandler(0, typeof(LevelEventHandler));
             RegisterEventHandler(1, typeof(TestLevelEventHandler));
             RegisterEventHandler(2, typeof(Level3EventHandler));
+            RegisterEventHandler(3, typeof(TutorialEventHandler));
 
             RegisterMission(MissionType.Tutorial, new GameMission() { Name = "Tutorial", Type = MissionType.Tutorial, LevelNames = { "Tutorial" } });
             RegisterMission(MissionType.Story, new GameMission() { Name = "Story", Type = MissionType.Story, LevelNames = { "Level1", "Level2", "Level3", "Level4", "Level5" } });
@@ -61,7 +64,7 @@ namespace AstroDroids.Managers
             RegisterMusic(1, "Industria"); //level music
             RegisterMusic(2, "space_boss_battle_bpm175"); //boss fight music
             RegisterMusic(3, "frozenjam-seamlessloop"); //level 1 music
-            RegisterMusic(4, "Party Sector"); //tutorial music?
+            RegisterMusic(4, "Party Sector"); //tutorial music
             RegisterMusic(5, "Flying me softly"); //level 4 music
             RegisterMusic(6, "unstable_field"); //level 3 music
             RegisterMusic(7, "Speedier Than Photons"); //level 2 music

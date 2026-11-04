@@ -19,6 +19,13 @@ namespace AstroDroids.Screens
             ResumeBtn.Click += ResumeBtn_Click;
             SettingsBtn.Click += SettingsBtn_Click;
             QuitBtn.Click += QuitBtn_Click;
+
+            MessageBoxOkBtn.Click += MessageBoxOkBtn_Click;
+        }
+
+        private void MessageBoxOkBtn_Click(object sender, EventArgs e)
+        {
+            scene.HideMessageBox();
         }
 
         private void SettingsBtn_Click(object sender, EventArgs e)

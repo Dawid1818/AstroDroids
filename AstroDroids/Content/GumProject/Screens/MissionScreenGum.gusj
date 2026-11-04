@@ -314,7 +314,7 @@
           "Type": "string",
           "SetsValue": true,
           "IsFile": true,
-          "ValueAsString": "Level previews\\Level1.png"
+          "ValueAsString": ""
         },
         {
           "Name": "Level1Card.Width",
@@ -375,7 +375,7 @@
           "Type": "string",
           "SetsValue": true,
           "IsFile": true,
-          "ValueAsString": "Level previews\\Level2.png"
+          "ValueAsString": ""
         },
         {
           "Name": "Level2Card.Width",
@@ -436,7 +436,7 @@
           "Type": "string",
           "SetsValue": true,
           "IsFile": true,
-          "ValueAsString": "Level previews\\Level3.png"
+          "ValueAsString": ""
         },
         {
           "Name": "Level3Card.Width",
@@ -497,7 +497,7 @@
           "Type": "string",
           "SetsValue": true,
           "IsFile": true,
-          "ValueAsString": "Level previews\\Level4.png"
+          "ValueAsString": ""
         },
         {
           "Name": "Level4Card.Width",
@@ -558,7 +558,7 @@
           "Type": "string",
           "SetsValue": true,
           "IsFile": true,
-          "ValueAsString": "Level previews\\Level5.png"
+          "ValueAsString": ""
         },
         {
           "Name": "Level5Card.Width",

@@ -1,4 +1,5 @@
-﻿using AstroDroids.Coroutines;
+﻿using AstroDroids.Components.Custom;
+using AstroDroids.Coroutines;
 using AstroDroids.Drawables;
 using AstroDroids.Entities.Friendly;
 using AstroDroids.Gameplay;
@@ -23,6 +24,8 @@ namespace AstroDroids.Scenes
 {
     public class GameScene : Scene, IPageHost
     {
+        public bool MessageBoxVisible { get { return ui.MessageBox.Visible; } }
+
         GameScreenGum ui;
         HintedScreenGum hinted;
         IMenuPage menuPage;
@@ -44,9 +47,44 @@ namespace AstroDroids.Scenes
 
         bool skipStartSequence = false;
 
+        List<TutorialHighlight> highlights = new List<TutorialHighlight>();
+
         public GameScene()
         {
 
+        }
+
+        public void DisplayMessageBox(string title, string content)
+        {
+            ui.MessageBoxTitle.Text = title;
+            ui.MessageBoxContent.SetTextNoTranslate(content);
+            ui.MessageBox.Visible = true;
+
+            ui.MessageBoxOkBtn.IsFocused = true;
+        }
+
+        public void AddHighlight(float x, float y, float width, float height)
+        {
+            TutorialHighlight highlight = new TutorialHighlight();
+            highlight.X = x;
+            highlight.Y = y;
+            highlight.Width = width;
+            highlight.Height = height;
+
+            highlights.Add(highlight);
+            ui.HighlightOverlay.AddChild(highlight);
+        }
+
+        public void ClearHighlights()
+        {
+            ui.HighlightOverlay.Children.Clear();
+            highlights.Clear();
+        }
+
+        public void HideMessageBox()
+        {
+            ui.MessageBox.Visible = false;
+            InteractiveGue.CurrentInputReceiver = null;
         }
 
         public void DisplayBossWarning()
@@ -136,7 +174,15 @@ namespace AstroDroids.Scenes
                 coroutineManager.StartCoroutine(levelStartSequence());
             else
             {
-                World.AddPlayer(new Player(0, new Vector2(World.Bounds.Width / 2 - 16, World.Bounds.Bottom - 64)));
+                Player player = new Player(0, new Vector2(World.Bounds.Width / 2 - 16, World.Bounds.Bottom - 64));
+                if (GameStateManager.GetMissionType() == MissionType.Tutorial)
+                {
+                    player.LockMovement = true;
+                    player.DisableShooting = true;
+                    player.DisableWeaponSwitching = true;
+                    World.PauseWaves = true;
+                }
+                World.AddPlayer(player);
                 World.StartWaves();
             }
         }
@@ -154,7 +200,7 @@ namespace AstroDroids.Scenes
                 debugPaused = !debugPaused;
             }
 
-            if ((InputSystem.GetKeyDown(Keys.Escape) || InputSystem.GetButtonDown(Buttons.Start)) && !transitioning && !gameLost && !levelFinished && !hinted.IsVisible)
+            if ((InputSystem.GetKeyDown(Keys.Escape) || InputSystem.GetButtonDown(Buttons.Start)) && !transitioning && !gameLost && !levelFinished && !hinted.IsVisible && !ui.MessageBox.Visible)
             {
                 SetPauseState(!paused);
             }
@@ -163,7 +209,7 @@ namespace AstroDroids.Scenes
             {
                 coroutineManager.Update(gameTime);
 
-                if (!paused)
+                if (!paused && !ui.MessageBox.Visible)
                 {
                     InputSystem.SetMouseLock(true);
 
@@ -399,7 +445,15 @@ namespace AstroDroids.Scenes
             if (TransitionManager.State != TransitionState.Idle)
                 yield return new WaitUntil(() => TransitionManager.State == TransitionState.Idle);
 
-            World.AddPlayer(new Player(0, new Vector2(World.Bounds.Width / 2 - 16, World.Bounds.Bottom - 64)));
+            Player player = new Player(0, new Vector2(World.Bounds.Width / 2 - 16, World.Bounds.Bottom - 64));
+            if (GameStateManager.GetMissionType() == MissionType.Editor || GameStateManager.GetMissionType() == MissionType.Tutorial)
+            {
+                player.LockMovement = true;
+                player.DisableShooting = true;
+                player.DisableWeaponSwitching = true;
+                World.PauseWaves = true;
+            }
+            World.AddPlayer(player);
 
             ui.MissionStatusContainer.Visible = true;
             switch (type)
@@ -626,6 +680,11 @@ namespace AstroDroids.Scenes
         public void TransitionToScene(Scene scene)
         {
             coroutineManager.StartCoroutine(TransitionToSceneCoroutine(scene));
+        }
+
+        internal void SetLevelHelpText(string text)
+        {
+            ui.LevelHelpLabel.SetTextNoTranslate(text);
         }
 
         internal void ShowLevel3Help()

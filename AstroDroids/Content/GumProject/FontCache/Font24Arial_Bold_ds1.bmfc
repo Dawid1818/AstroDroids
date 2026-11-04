@@ -34,7 +34,7 @@ fourChnlPacked=0
 outlineThickness=0
 
 # selected chars
-chars=32-126,160-383
+chars=32-126,160-399
 
 # output path
 outputPath=Font24Arial_Bold_ds1
