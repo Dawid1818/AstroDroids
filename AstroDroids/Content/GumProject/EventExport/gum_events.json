@@ -539,6 +539,20 @@
         "ElementType": "Screens",
         "EventType": 7,
         "TimestampUtc": "2026-11-03T12:07:10.1820982Z"
+      },
+      {
+        "NewName": "GameScreenGum.TutorialHighlightInstance",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-11-07T11:17:41.0096609Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "GameScreenGum.Custom/TutorialHighlight TutorialHighlightInstance in GameScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-11-07T11:18:19.2199095Z"
       }
     ]
   }

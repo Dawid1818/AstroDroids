@@ -1,22 +1,17 @@
 ﻿using AstroDroids.Coroutines;
 using AstroDroids.Entities.Friendly;
-using AstroDroids.Entities.Hostile;
 using AstroDroids.Gameplay;
 using AstroDroids.Graphics;
 using AstroDroids.Input;
 using AstroDroids.Managers;
 using AstroDroids.Scenes;
 using Gum;
-using Gum.Localization;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 using MonoGame.Extended;
 using System;
 using System.Collections;
-using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace AstroDroids.Levels
 {
@@ -29,6 +24,11 @@ namespace AstroDroids.Levels
             AddEvent(10, "Tutorial1", () =>
             {
                 Scene.World.StartCoroutine(TutorialCoro());
+            });
+
+            AddEvent(11, "Tutorial2", () =>
+            {
+                Scene.World.StartCoroutine(OutroCoro());
             });
         }
 
@@ -47,6 +47,14 @@ namespace AstroDroids.Levels
             return SettingsManager.curSettings.Actions[action].GamepadButton;
         }
 
+        IEnumerator OutroCoro()
+        {
+            GameScene gameScene = Scene as GameScene;
+
+            gameScene.DisplayMessageBox("T_Tutorial13Title", Translate("T_Tutorial13Content"));
+            yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
+        }
+
         IEnumerator TutorialCoro()
         {
             yield return null;
@@ -58,21 +66,24 @@ namespace AstroDroids.Levels
             player.DisableShooting = true;
             player.DisableWeaponSwitching = true;
 
+
+
             //Intro
+
             gameScene.DisplayMessageBox("T_Tutorial1Title", Translate("T_Tutorial1Content"));
 
             yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
             //
 
             //Movement tutorial
-            gameScene.DisplayMessageBox("T_Tutorial2Title", string.Format(Translate("T_Tutorial2Content"), GetKey(GameAction.Up).ToString(), GetKey(GameAction.Left).ToString(), GetKey(GameAction.Down).ToString(), GetKey(GameAction.Right).ToString(), GetButton(GameAction.Up).ToString(), GetButton(GameAction.Left).ToString(), GetButton(GameAction.Down).ToString(), GetButton(GameAction.Right).ToString()));
+            gameScene.DisplayMessageBox("T_Tutorial2Title", string.Format(Translate("T_Tutorial2Content"), GetKey(GameAction.Up).ToString(), GetKey(GameAction.Left).ToString(), GetKey(GameAction.Down).ToString(), GetKey(GameAction.Right).ToString(), GetButton(GameAction.Up).ToString(), GetButton(GameAction.Left).ToString(), GetButton(GameAction.Down).ToString(), GetButton(GameAction.Right).ToString(), GetKey(GameAction.Focus).ToString(), GetButton(GameAction.Focus).ToString()));
 
-            if(player != null)
+            if (player != null)
             {
                 RectangleF bbox = player.ToRectangleF();
                 bbox.Inflate(32f, 32f);
-                bbox.Offset(-(player.Width / 2f), -(player.Height / 2f));
-                gameScene.AddHighlight(bbox.X, bbox.Y, bbox.Width, bbox.Height);
+                bbox.Offset(player.Width, player.Height);
+                gameScene.AddHighlight(player.Transform.Position.X, player.Transform.Position.Y, bbox.Width, bbox.Height);
             }
 
             yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
@@ -98,7 +109,7 @@ namespace AstroDroids.Levels
 
                 bool updateText = false;
 
-                if(savedPos.X < curPos.X && !movedRight)
+                if (savedPos.X < curPos.X && !movedRight)
                 {
                     movedRight = true;
                     updateText = true;
@@ -124,12 +135,12 @@ namespace AstroDroids.Levels
 
                 savedPos = curPos;
 
-                if(updateText)
+                if (updateText)
                 {
                     gameScene.SetLevelHelpText(string.Format(Translate("T_Tutorial2Help"), movedUp ? locYes : locNo, movedLeft ? locYes : locNo, movedDown ? locYes : locNo, movedRight ? locYes : locNo));
                 }
 
-                if(movedLeft && movedRight && movedDown && movedUp)
+                if (movedLeft && movedRight && movedDown && movedUp)
                 {
                     break;
                 }
@@ -161,7 +172,7 @@ namespace AstroDroids.Levels
 
             player.DisableShooting = false;
 
-            while(true)
+            while (true)
             {
                 targetsLeft = gameScene.World.Neutrals.OfType<TutorialTarget>().Count();
                 //targetsLeft = 2;
@@ -274,6 +285,7 @@ namespace AstroDroids.Levels
             yield return new WaitForSeconds(0.5f);
             //
 
+
             //Interface tutorial
             player.DisableShooting = true;
             gameScene.DisplayMessageBox("T_Tutorial7Title", Translate("T_Tutorial7Content"));
@@ -281,16 +293,31 @@ namespace AstroDroids.Levels
             yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
 
             gameScene.DisplayMessageBox("T_Tutorial8Title", Translate("T_Tutorial8Content"));
-            gameScene.AddHighlight(0, 0, 100, 100);
+            gameScene.AddHighlight(55, 11, 113, 30);
 
             yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
             gameScene.ClearHighlights();
 
             gameScene.DisplayMessageBox("T_Tutorial9Title", Translate("T_Tutorial9Content"));
-            gameScene.AddHighlight(0, Screen.ScreenHeight - 100, 100, 100);
+            gameScene.AddHighlight(60, Screen.ScreenHeight - 62, 120, 120);
 
             yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
             gameScene.ClearHighlights();
+
+            gameScene.DisplayMessageBox("T_Tutorial10Title", Translate("T_Tutorial10Content"));
+            yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
+
+            gameScene.DisplayMessageBox("T_Tutorial11Title", Translate("T_Tutorial11Content"));
+            yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
+
+            gameScene.DisplayMessageBox("T_Tutorial12Title", Translate("T_Tutorial12Content"));
+            yield return new WaitUntil(() => !gameScene.MessageBoxVisible);
+
+            player.DisableShooting = false;
+            player.DisableWeaponSwitching = false;
+            player.LockMovement = false;
+
+            gameScene.World.PauseWaves = false;
         }
     }
 }

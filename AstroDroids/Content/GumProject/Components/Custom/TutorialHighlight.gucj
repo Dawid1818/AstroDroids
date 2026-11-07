@@ -21,7 +21,7 @@
           "Name": "PanelBG.ColorCategoryState",
           "Type": "ColorCategory",
           "SetsValue": true,
-          "ValueAsString": "Primary"
+          "ValueAsString": "Warning"
         },
         {
           "Name": "PanelBG.Height",
@@ -76,6 +76,18 @@
           "Type": "float",
           "SetsValue": true,
           "ValueAsFloat": 266
+        },
+        {
+          "Name": "XOrigin",
+          "Type": "HorizontalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
+        },
+        {
+          "Name": "YOrigin",
+          "Type": "VerticalAlignment",
+          "SetsValue": true,
+          "ValueAsInt": 1
         }
       ],
       "VariableLists": []

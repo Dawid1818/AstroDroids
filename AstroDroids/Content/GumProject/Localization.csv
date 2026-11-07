@@ -62,15 +62,21 @@ Pamiętaj że możesz zmienić swoją broń za pomocą przycisku X."
 T_MouseSensitivty,Mouse sensitivity,Czułość myszki
 T_Ok,Okay,Okej
 T_Tutorial1Title,Tutorial,Samouczek
-T_Tutorial1Content,Welcome to AstroDroids! In this game you assume control of a starship sent on a mission to repel incoming attacks towards Earth done by mysterious ships controlled by androids.,"Witaj w AstroDroids! W tej grze przejmujesz kontrolę nad statkiem kosmicznym, wysłanym z misją odparcia ataków na Ziemię, przeprowadzane przez tajemnicze statki sterowane przez androidy."
+T_Tutorial1Content,"Welcome to AstroDroids!
+In this game you assume control of a starship sent on a mission to repel incoming attacks towards Earth done by mysterious ships controlled by androids.","Witaj w AstroDroids!
+W tej grze przejmujesz kontrolę nad statkiem kosmicznym, wysłanym z misją
+odparcia ataków na Ziemię, przeprowadzane przez tajemnicze statki sterowane przez androidy."
 T_Tutorial2Title,Ship movement,Poruszanie statkiem
 T_Tutorial2Content,"This is your ship, which by the way can be customized in the main menu. 
 You can move it by using your ""{0}"" ""{1}"" ""{2}"" ""{3}"" keyboard keys, 
 ""{4}"" ""{5}"" ""{6}"" ""{7}"" gamepad buttons,
-dragging your left gamepad joystick or moving your mouse. Try it!","To jest twój statek, który możesz również personalizować w menu głównym.
-Możesz nim poruszać za pomocą twoich ""{0}"" ""{1}"" ""{2}"" ""{3}"" przycisków klawiatury,
+dragging your left gamepad joystick or moving your mouse.
+Additionally, you can move at a slower speed by holding the ""{8}"" and ""{9}"" keyboard and gamepad buttons respectively. Try it!","To jest twój statek, który możesz również personalizować w menu głównym.
+Możesz nim poruszać za pomocą twoich
+""{0}"" ""{1}"" ""{2}"" ""{3}"" przycisków klawiatury,
 ""{4}"" ""{5}"" ""{6}"" ""{7}"" przycisków kontrolera,
-przeciągając lewy drążek kontrolera lub poruszając myszą. Spróbuj!"
+przeciągając lewy drążek kontrolera lub poruszając myszą.
+Dodatkowo, możesz poruszać się wolniej poprzez trzymanie odpowiednio przycisków ""{8}"" i ""{9}"" dla klawiatury oraz kontrolera. Spróbuj!"
 T_Tutorial2Help,"Try moving your ship to continue
 Moved up: {0}
 Moved left: {1}
@@ -86,20 +92,22 @@ T_Tutorial3Title,Weapons,Działa
 T_Tutorial3Content,"Your ship is equipped with three different weapons:
 the Pulse Cannon, Laser Cannon and Plasma Mortar.
 They all serve different purposes in combat.
-To fire your currently selected weapon, which is the Pulse Cannon, hold the ""{0}"" keyboard key or ""{1}"" gamepad button.","Twój statek jest wyposażony w trzy inne bronie:
+To fire your currently selected weapon, which is the Pulse Cannon, hold the ""{0}"" keyboard key or ""{1}"" gamepad button.","Twój statek jest wyposażony w trzy różne bronie:
 Działko Pulsowe, Działko Laserowe oraz Moździerz Plazmowy.
 Bronie te pełnią różne funkcję podczas walki.
-Aby wystrzelić z aktualnie wybranej broni, czyli działa pulsowego, przytrzymaj klawisz ""{0}"" na klawiaturze lub przycisk ""{1}"" na kontrolerze."
+Aby wystrzelić z aktualnie wybranej broni, czyli Działka Pulsowego, przytrzymaj klawisz ""{0}"" na klawiaturze lub przycisk ""{1}"" na kontrolerze."
 T_Tutorial3Help,"Shoot down all the targets to continue
 Targets left: {0}","Zestrzel wszystkie cele aby kontynuować
 Pozostałe cele: {0}"
 T_Tutorial4Title,Pulse Cannon,Działko Pulsowe
-T_Tutorial4Content,"Nice shooting! The Pulse Cannon is a fast-firing general purpose weapon, with a decent spread and damage. It is effective against most enemies, especially faster moving ones.","Świetny strzał! Działo Pulsowe to szybkostrzelna broń uniwersalna o przyzwoitym rozrzucie i zadawanych obrażeniach. Jest skuteczna przeciwko większości wrogów, zwłaszcza tym poruszającym się szybciej."
+T_Tutorial4Content,"Nice shooting! The Pulse Cannon is a fast-firing general purpose weapon, with a decent spread and damage. It is effective against most enemies, especially faster moving ones.","Świetny strzał! Działko Pulsowe to szybkostrzelna broń uniwersalna o przeciętnym polu ostrzału i zadawanych obrażeniach. Jest skuteczna przeciwko większości wrogów, zwłaszcza tym poruszających się szybciej."
 T_Tutorial5Title,Laser Cannon,Działko Laserowe
 T_Tutorial5Content,"Let's now give the Laser Cannon a try! The Laser Cannon is a high-damage as well as high-precision weapon.
 The longer you hold the fire button, the more damage it deals. It's really good for taking down tough targets and can even pierce several enemies in a row!
-To switch your currently selected weapon, press the ""{0}"" keyboard key or ""{1}"" gamepad button.","A teraz wypróbujmy Działko Laserowe! To broń zadająca duże obrażenia i cechująca się wysoką precyzją.
+
+To switch your currently selected weapon, press the ""{0}"" keyboard key or ""{1}"" gamepad button.","A teraz wypróbujmy Działko Laserowe! Ta broń zadaję duże obrażenia i cechuję się wysoką precyzją.
 Im dłużej przytrzymasz przycisk strzału, tym większe obrażenia zostaną zadane. Działko Laserowe świetnie sprawdza się w eliminowaniu wytrzymałych przeciwników, a nawet potrafi przebić kilku wrogów ustawionych w jednej linii!
+
 Aby zmienić aktualnie wybraną broń, naciśnij klawisz ""{0}"" na klawiaturze lub przycisk ""{1}"" na kontrolerze."
 T_Tutorial5Help,"Shoot down all the targets to continue
 Switched to Laser Cannon: {0}
@@ -107,7 +115,7 @@ Targets left: {1}","Zestrzel wszystkie cele aby kontynuować
 Przełączono na Działko Laserowe: {0}
 Pozostałe cele: {1}"
 T_Tutorial6Title,Plasma Mortar,Moździerz Plazmowy
-T_Tutorial6Content,"Great! And last but not least, we have the Plasma Mortar weapon. This weapon is unique in that it is fired in the direction you're currently moving. It's explosion is also capable of hitting several enemies at the same time, and on higher power levels it even has explosive clusters.","Świetnie! Na koniec warto wspomnieć o broni Moździerz Plazmowy. Jej unikalną cechą jest to, że strzela w kierunku, w którym aktualnie się poruszasz. Eksplozja może objąć kilku przeciwników jednocześnie, a na wyższych poziomach mocy pocisk rozdziela się na mniejsze ładunki wybuchowe."
+T_Tutorial6Content,"Great! And last but not least, we have the Plasma Mortar weapon. This weapon is unique in that it is fired in the direction you're currently moving. It's explosion is also capable of hitting several enemies at the same time, and on higher power levels it even has explosive clusters.","Świetnie! Na koniec warto wspomnieć o broni Moździerz Plazmowy. Jej unikalną cechą jest to, że jest wystrzeliwana w kierunku, w którym aktualnie się poruszasz. Eksplozja może objąć kilku przeciwników jednocześnie, a na wyższych poziomach mocy pocisk rozdziela się na mniejsze ładunki wybuchowe."
 T_Tutorial6Help,"Shoot down all the targets to continue
 Switched to Plasma Mortar: {0}
 Targets left: {1}","Zestrzel wszystkie cele aby kontynuować
@@ -129,3 +137,19 @@ your current number of lives, your selected weapon, and your firepower level.
 Once you run out of lives, the game is over.","W lewym dolnym rogu ekranu znajdują się trzy elementy:
 aktualna liczba żyć, wybrana broń oraz poziom siły ognia.
 Gdy skończą ci się życia, gra dobiega końca."
+T_Tutorial10Title,"Firepower level","Poziom siły ognia"
+T_Tutorial10Content,"When you destroy enemy ships, there's a chance they will drop a power-up. Collecting these power-ups increases your firepower level, which in turn increases the damage and effectiveness of your weapons.","Gdy zniszczysz wrogie statki, istnieje szansa, że upuszczą one power-up. Zbieranie tych power-up zwiększa twój poziom siły ognia, co z kolei zwiększa obrażenia i skuteczność twoich broni."
+T_Tutorial11Title,"Enemies","Przeciwnicy"
+T_Tutorial11Content,"There are many different types of enemies in this game,
+each with their own unique behavior and attack patterns.
+Some enemies are fast and agile,
+while others are slow but heavily armored.
+Learn their patterns and adapt your strategy accordingly.","W tej grze istnieje wiele różnych typów przeciwników, z których
+każdy ma swoje unikalne zachowanie i wzorce ataku.
+Niektórzy przeciwnicy są szybcy i zwinni,
+podczas gdy inni są wolni, ale mocno opancerzeni.
+Naucz się ich wzorców i dostosuj swoją strategię odpowiednio."
+T_Tutorial12Title,"Enemies","Przeciwnicy"
+T_Tutorial12Content,"It's time for you to put your skills to the test! You're about to face several waves of enemies, good luck!","Czas, abyś sprawdził swoje umiejętności w praktyce! Czeka ciebie starcie z kilkoma falami przeciwników, powodzenia!"
+T_Tutorial13Title,"Congratulations!","Gratulacje!"
+T_Tutorial13Content,"Congratulations! You've completed the tutorial and are now ready to take on the main game and save our planet Earth!","Gratulacje! Ukończyłeś samouczek i jesteś teraz gotowy, aby zmierzyć się z główną grą i uratować naszą planetę Ziemię!"

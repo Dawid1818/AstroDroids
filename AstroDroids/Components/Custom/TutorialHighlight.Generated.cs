@@ -9,9 +9,10 @@ using GumRuntime;
 using RenderingLibrary.Graphics;
 using System.Linq;
 namespace AstroDroids.Components.Custom;
+[global::Gum.DataTypes.GumElement("Custom/TutorialHighlight")]
 partial class TutorialHighlight : global::Gum.Forms.Controls.FrameworkElement
 {
-    #if UNITY_5_3_OR_NEWER
+    #if UNITY_5_3_OR_NEWER && !GUM_NO_UNITY_ENGINE
     [UnityEngine.RuntimeInitializeOnLoadMethod(UnityEngine.RuntimeInitializeLoadType.SubsystemRegistration)]
     #else
     [System.Runtime.CompilerServices.ModuleInitializer]
@@ -21,7 +22,7 @@ partial class TutorialHighlight : global::Gum.Forms.Controls.FrameworkElement
         var template = new global::Gum.Forms.VisualTemplate((vm, createForms) =>
         {
             var visual = new global::Gum.GueDeriving.ContainerRuntime();
-            var element = ObjectFinder.Self.GetElementSave("Custom/TutorialHighlight") ?? throw new System.InvalidOperationException("Could not find an element named Custom/TutorialHighlight - did you forget to load a Gum project?");
+            var element = ObjectFinder.Self.GetRequiredElementSave("Custom/TutorialHighlight");
             element.SetGraphicalUiElement(visual, RenderingLibrary.SystemManagers.Default);
             if(createForms) visual.FormsControlAsObject = new TutorialHighlight(visual);
             return visual;

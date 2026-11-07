@@ -65,11 +65,7 @@ namespace AstroDroids.Scenes
 
         public void AddHighlight(float x, float y, float width, float height)
         {
-            TutorialHighlight highlight = new TutorialHighlight();
-            highlight.X = x;
-            highlight.Y = y;
-            highlight.Width = width;
-            highlight.Height = height;
+            TutorialHighlight highlight = new TutorialHighlight(x, y, width, height);
 
             highlights.Add(highlight);
             ui.HighlightOverlay.AddChild(highlight);
@@ -239,6 +235,14 @@ namespace AstroDroids.Scenes
                 else
                 {
                     InputSystem.SetMouseLock(false);
+                }
+
+                if(!paused)
+                {
+                    foreach (var item in highlights)
+                    {
+                        item.Update(gameTime);
+                    }
                 }
 
                 if (menuPage != null)
@@ -446,7 +450,7 @@ namespace AstroDroids.Scenes
                 yield return new WaitUntil(() => TransitionManager.State == TransitionState.Idle);
 
             Player player = new Player(0, new Vector2(World.Bounds.Width / 2 - 16, World.Bounds.Bottom - 64));
-            if (GameStateManager.GetMissionType() == MissionType.Editor || GameStateManager.GetMissionType() == MissionType.Tutorial)
+            if (GameStateManager.GetMissionType() == MissionType.Tutorial)
             {
                 player.LockMovement = true;
                 player.DisableShooting = true;

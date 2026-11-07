@@ -19,6 +19,7 @@ namespace AstroDroids.Screens
             ReturnBtn.Click += ReturnBtn_Click;
             BossRushBtn.Click += BossRushBtn_Click;
             StoryBtn.Click += StoryBtn_Click;
+            TutorialBtn.Click += TutorialBtn_Click;
 
             hinted.AddHint("T_Navigate", Icon2.IconCategory.ArrowKeys, Icon2.IconCategory.ControllerLeftJoystick, Icon2.IconCategory.MouseNMB);
             hinted.AddHint("T_Select", Icon2.IconCategory.ZKey, Icon2.IconCategory.ControllerA, Icon2.IconCategory.MouseLMB);
@@ -30,9 +31,17 @@ namespace AstroDroids.Screens
             BossRushBtn.SpatialNavigationDown = ReturnBtn;
         }
 
+
         public void Update(GameTime gameTime)
         {
 
+        }
+
+        private void TutorialBtn_Click(object sender, EventArgs e)
+        {
+            GameStateManager.NewState(GameDatabase.GetMission(MissionType.Tutorial));
+
+            scene.TransitionToScene(new GameScene());
         }
 
         private void StoryBtn_Click(object sender, EventArgs e)
