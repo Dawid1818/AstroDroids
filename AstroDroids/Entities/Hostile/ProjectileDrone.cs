@@ -222,7 +222,12 @@ namespace AstroDroids.Entities.Hostile
 
             if(!CanBeDamaged)
             {
-                Screen.spriteBatch.DrawCircle(Transform.Position, 42, 12, new Color(Color.Red.R, Color.Red.G, Color.Red.B, (byte)127), 12);
+                Color fillColor = new Color(Color.Red.R, Color.Red.G, Color.Red.B, (byte)63);
+                Color borderColor = new Color(Color.Orange.R, Color.Orange.G, Color.Orange.B, (byte)255);
+                Color lightColor = new Color(Color.Red.R + 127, Color.Red.G + 127, Color.Red.B + 127, (byte)127);
+                float size = 35;
+                Screen.shapeBatch.DrawCircle(Transform.Position, size - 3, new Apos.Shapes.Gradient(Transform.Position, lightColor, Transform.Position + new Vector2(60, 0), fillColor, Apos.Shapes.Gradient.Shape.Radial), borderColor, 1);
+                Screen.shapeBatch.BorderCircleBlurred(Transform.Position, size, borderColor, 2, 3);
             }
         }
 

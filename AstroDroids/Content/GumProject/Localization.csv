@@ -9,8 +9,8 @@ T_Return,Back,Wróć
 T_Body,Body,Kadłub
 T_Weapons,Cannons,Działa
 T_Engines,Engines,Silniki
-T_Cockpit,Cockpit,Kokpit
-T_CockpitGlass,Cockpit Glass,Szkło kokpitu
+T_Cockpit,Cockpit,Kabina
+T_CockpitGlass,Cockpit Glass,Szyba kabiny
 T_Wings,Wings,Skrzydła
 T_Select,Select,Wybierz
 T_Navigate,Navigate,Nawiguj

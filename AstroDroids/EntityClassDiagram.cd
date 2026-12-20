@@ -1,129 +1,143 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="AstroDroids.Entities.Entity" Collapsed="true">
-    <Position X="5" Y="1.25" Width="1.5" />
+    <Position X="4.75" Y="1.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQAAAAACAAAQgQAgAAAAAQAAAACBAAAAAAAAAAAAAA=</HashCode>
       <FileName>Entities\Entity.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.CollidableEntity" Collapsed="true">
-    <Position X="5" Y="2.25" Width="1.5" />
+    <Position X="4.75" Y="2.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAgQAAABAAAIAQAABAAAEAAAAAAAAAwACAAAAAgCIA=</HashCode>
       <FileName>Entities\CollidableEntity.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.AliveEntity" Collapsed="true">
-    <Position X="5" Y="3.5" Width="1.5" />
+    <Position X="4.75" Y="3.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AMAACACAAAAAAABAAEAAAAAAAAAAAAAAAAAAAiAAAIA=</HashCode>
       <FileName>Entities\AliveEntity.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Enemy" Collapsed="true">
-    <Position X="5" Y="5.25" Width="1.5" />
+    <Position X="4.75" Y="4.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAYCQAEAARCgAAAAAEAEAAAAAAAAAIAIAggAAwIA=</HashCode>
       <FileName>Entities\Enemy.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Projectiles.Projectile" Collapsed="true">
-    <Position X="8.25" Y="3.5" Width="1.5" />
+    <Position X="6.5" Y="3.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAABAAQAA=</HashCode>
       <FileName>Projectiles\Projectile.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Projectiles.PulseCannonProjectile" Collapsed="true">
-    <Position X="10.75" Y="3.5" Width="1.5" />
+    <Position X="8.5" Y="3.5" Width="2" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAAAAhgAAAAAAAAAAAAQBAwAAAAAAAABAAAw=</HashCode>
       <FileName>Projectiles\PulseCannonProjectile.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Projectiles.PlasmaMortarProjectile" Collapsed="true">
-    <Position X="10.75" Y="4.75" Width="1.5" />
+    <Position X="8.25" Y="4.75" Width="2" />
     <TypeIdentifier>
       <HashCode>AgSAAAAAAQAAggAAAIAAAAgAABAAQQAAAAAAAABAAAA=</HashCode>
       <FileName>Projectiles\PlasmaMortarProjectile.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="AstroDroids.Projectiles.LaserCannonProjectile" Collapsed="true">
-    <Position X="10.75" Y="6" Width="1.5" />
-    <TypeIdentifier>
-      <HashCode>AgQABAAAAAAAggAAAAAAAAAAAFAAAAgEAAQABABAAAQ=</HashCode>
-      <FileName>Projectiles\LaserCannonProjectile.cs</FileName>
-    </TypeIdentifier>
-  </Class>
   <Class Name="AstroDroids.Projectiles.Hostile.SentinelLaser" Collapsed="true">
-    <Position X="10.75" Y="2.25" Width="1.5" />
+    <Position X="8.75" Y="2.25" Width="1.75" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAAAAggAAAAAAAAAhAAAAAAAAAEQAAAIAAAA=</HashCode>
       <FileName>Projectiles\Hostile\SentinelLaser.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Projectiles.Hostile.SolarCircleProjectile" Collapsed="true">
-    <Position X="8.25" Y="2.25" Width="1.5" />
+    <Position X="6.5" Y="2.25" Width="2" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAAEAgggAAAAAAQghBAAAAAAEAkQAAAIAAQA=</HashCode>
       <FileName>Projectiles\Hostile\SolarCircleProjectile.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Projectiles.Hostile.SpinLaserBeam" Collapsed="true">
-    <Position X="8.25" Y="6" Width="1.5" />
+    <Position X="6.5" Y="4.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAAAAAgAAAAAAAAAAAAAAAAAEAAQAAABAAAA=</HashCode>
       <FileName>Projectiles\Hostile\SpinLaserBeam.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Friendly.Player" Collapsed="true">
-    <Position X="2.75" Y="5.25" Width="1.5" />
+    <Position X="2.75" Y="4.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQAAAAgASAgAgAAgAAAAIAQEgIBAQgBgMAAgAAKgMA=</HashCode>
       <FileName>Entities\Friendly\Player.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Friendly.FirepowerPickup" Collapsed="true">
-    <Position X="2.75" Y="2.25" Width="1.5" />
+    <Position X="2.5" Y="3.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAAAAAA=</HashCode>
       <FileName>Entities\Friendly\FirepowerPickup.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Hostile.BasicEnemy" Collapsed="true">
-    <Position X="2.5" Y="7" Width="1.5" />
+    <Position X="2" Y="6" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAAAAAgAAAAAAAAAAABAAAgAAAAQAAABAAAA=</HashCode>
       <FileName>Entities\Hostile\BasicEnemy.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Hostile.Overseer" Collapsed="true">
-    <Position X="4.75" Y="7" Width="1.5" />
+    <Position X="3.75" Y="6" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQgAAEUAAIAAgAgCIIEAAAAQIAEAhgAACAQAIBBgJA=</HashCode>
       <FileName>Entities\Hostile\Overseer.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Hostile.ProximityMine" Collapsed="true">
-    <Position X="7" Y="7" Width="1.5" />
+    <Position X="5.5" Y="6" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQAAAAAAYAgBgAAAAAAARAgAAABCwAEQAQAAABAAIQ=</HashCode>
       <FileName>Entities\Hostile\ProximityMine.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Hostile.Shielder" Collapsed="true">
-    <Position X="2.5" Y="8" Width="1.5" />
+    <Position X="2" Y="7" Width="1.5" />
     <TypeIdentifier>
       <HashCode>BAQAAAAQAAAABgAAAIAAAAAAAAAAAgAAAAQQAABAAIA=</HashCode>
       <FileName>Entities\Hostile\Shielder.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="AstroDroids.Entities.Hostile.Siege" Collapsed="true">
-    <Position X="4.75" Y="8" Width="1.5" />
+    <Position X="3.75" Y="7" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAQgAAEQAAAABgAACAAAAAAAQAAEChAAACAQAABBhIA=</HashCode>
       <FileName>Entities\Hostile\Siege.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AstroDroids.Entities.Hostile.Bosses.SnakeBoss" Collapsed="true">
+    <Position X="5.5" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgSAIAAwgQCALgAACBQBJhIgAEBBABAQCARAAAAAmMA=</HashCode>
+      <FileName>Entities\Hostile\Bosses\SnakeBoss.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AstroDroids.Entities.Effects.SimpleHitEffect" Collapsed="true">
+    <Position X="2.5" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAgAAACAAAAAAAAAAAACAAAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Effects\SimpleHitEffect.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AstroDroids.Entities.Effects.StandardExplosion" Collapsed="true">
+    <Position X="2.5" Y="2.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAgAAAAAAAAACABAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>Entities\Effects\StandardExplosion.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Font Name="Segoe UI" Size="9" />

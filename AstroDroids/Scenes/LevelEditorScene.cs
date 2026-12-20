@@ -82,9 +82,6 @@ namespace AstroDroids.Scenes
             pathBrowser = new PathBrowser(this);
 
             CreateNewLevel();
-
-            //temporary
-            LoadLevel("Tutorial");
         }
 
         public void LoadLevel(string name)
