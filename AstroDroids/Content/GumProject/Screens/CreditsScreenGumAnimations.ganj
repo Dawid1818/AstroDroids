@@ -1,0 +1,39 @@
+{
+  "ElementName": null,
+  "Animations": [
+    {
+      "Name": "Enter",
+      "Loops": false,
+      "States": [],
+      "Animations": [],
+      "Events": []
+    },
+    {
+      "Name": "Leave",
+      "Loops": false,
+      "States": [],
+      "Animations": [],
+      "Events": []
+    },
+    {
+      "Name": "CreditsScrollAnim",
+      "Loops": false,
+      "States": [
+        {
+          "StateName": "CreditsScroll/Bottom",
+          "Time": 0,
+          "InterpolationType": 7,
+          "Easing": 1
+        },
+        {
+          "StateName": "CreditsScroll/Top",
+          "Time": 30,
+          "InterpolationType": 7,
+          "Easing": 1
+        }
+      ],
+      "Animations": [],
+      "Events": []
+    }
+  ]
+}

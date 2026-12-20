@@ -17,6 +17,7 @@ namespace AstroDroids.Screens
             CustomizeBtn.Click += CustomizeBtn_Click;
             SettingsBtn.Click += SettingsBtn_Click;
             LeaderboardBtn.Click += LeaderboardBtn_Click;
+            CreditsBtn.Click += CreditsBtn_Click;
             ExitBtn.Click += ExitBtn_Click;
 
             //for animation purposes
@@ -87,6 +88,11 @@ namespace AstroDroids.Screens
             //SoundManager.PlaySound("ShieldOff", AstroDroidsGame.rnd.NextSingle() * 2f);
             scene.SetPage(new LeaderboardScreenGum(), true);
             //scene.SetPage(new HighscoreScreenGum(), true);
+        }
+
+        private void CreditsBtn_Click(object sender, EventArgs e)
+        {
+            scene.SetPage(new CreditsScreenGum(), true);
         }
 
         private void ExitBtn_Click(object sender, EventArgs e)

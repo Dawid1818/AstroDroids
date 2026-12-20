@@ -57,7 +57,7 @@
     "Localization.csv"
   ],
   "ShowLocalizationInGum": true,
-  "CurrentLanguageIndex": 1,
+  "CurrentLanguageIndex": 2,
   "ScreenReferences": [
     {
       "Name": "AudioSettingsScreenGum",
@@ -71,6 +71,11 @@
     },
     {
       "Name": "ControlsSettingsScreenGum",
+      "ElementType": 0,
+      "LinkType": 0
+    },
+    {
+      "Name": "CreditsScreenGum",
       "ElementType": 0,
       "LinkType": 0
     },

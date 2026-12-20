@@ -1,0 +1,415 @@
+info face="Arial" size=18 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+common lineHeight=21 base=17 scaleW=512 scaleH=512 pages=1 packed=0 alphaChnl=0 redChnl=0 greenChnl=0 blueChnl=0
+page id=0 file="Font18Arial_ds0_0.png"
+chars count=335
+char id=32 x=186 y=294 width=0 height=0 xoffset=0 yoffset=17 xadvance=5 page=0 chnl=15
+char id=33 x=178 y=98 width=3 height=13 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=34 x=44 y=161 width=6 height=5 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=35 x=105 y=108 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=36 x=73 y=286 width=10 height=16 xoffset=0 yoffset=3 xadvance=10 page=0 chnl=15
+char id=37 x=96 y=395 width=14 height=13 xoffset=1 yoffset=4 xadvance=16 page=0 chnl=15
+char id=38 x=140 y=321 width=12 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=39 x=132 y=351 width=3 height=5 xoffset=0 yoffset=4 xadvance=3 page=0 chnl=15
+char id=40 x=7 y=322 width=5 height=17 xoffset=1 yoffset=4 xadvance=6 page=0 chnl=15
+char id=41 x=10 y=286 width=5 height=17 xoffset=1 yoffset=4 xadvance=6 page=0 chnl=15
+char id=42 x=54 y=212 width=7 height=5 xoffset=0 yoffset=4 xadvance=7 page=0 chnl=15
+char id=43 x=63 y=269 width=9 height=8 xoffset=1 yoffset=7 xadvance=11 page=0 chnl=15
+char id=44 x=162 y=301 width=3 height=5 xoffset=1 yoffset=15 xadvance=5 page=0 chnl=15
+char id=45 x=59 y=158 width=6 height=2 xoffset=0 yoffset=12 xadvance=6 page=0 chnl=15
+char id=46 x=108 y=375 width=3 height=2 xoffset=1 yoffset=15 xadvance=5 page=0 chnl=15
+char id=47 x=182 y=140 width=5 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=48 x=105 y=122 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=49 x=170 y=112 width=6 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=50 x=105 y=136 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=51 x=110 y=150 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=52 x=110 y=164 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=53 x=112 y=178 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=54 x=112 y=192 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=55 x=115 y=206 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=56 x=115 y=220 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=57 x=116 y=108 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=58 x=84 y=319 width=3 height=9 xoffset=1 yoffset=8 xadvance=5 page=0 chnl=15
+char id=59 x=94 y=250 width=3 height=12 xoffset=1 yoffset=8 xadvance=5 page=0 chnl=15
+char id=60 x=92 y=441 width=10 height=9 xoffset=0 yoffset=6 xadvance=11 page=0 chnl=15
+char id=61 x=143 y=290 width=9 height=6 xoffset=1 yoffset=8 xadvance=11 page=0 chnl=15
+char id=62 x=175 y=463 width=10 height=9 xoffset=0 yoffset=6 xadvance=11 page=0 chnl=15
+char id=63 x=116 y=122 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=64 x=0 y=268 width=18 height=17 xoffset=0 yoffset=4 xadvance=18 page=0 chnl=15
+char id=65 x=97 y=378 width=14 height=13 xoffset=-1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=66 x=166 y=353 width=11 height=13 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=67 x=98 y=333 width=13 height=13 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=68 x=140 y=335 width=12 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=69 x=138 y=479 width=11 height=13 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=70 x=116 y=136 width=10 height=13 xoffset=1 yoffset=4 xadvance=11 page=0 chnl=15
+char id=71 x=98 y=347 width=13 height=13 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=72 x=138 y=493 width=11 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=73 x=182 y=98 width=3 height=13 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=74 x=178 y=252 width=8 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=75 x=150 y=479 width=11 height=13 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=76 x=168 y=239 width=9 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=77 x=108 y=361 width=13 height=13 xoffset=1 yoffset=4 xadvance=15 page=0 chnl=15
+char id=78 x=151 y=462 width=11 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=79 x=96 y=409 width=14 height=13 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=80 x=153 y=445 width=11 height=13 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=81 x=87 y=190 width=14 height=14 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=82 x=141 y=297 width=12 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=83 x=126 y=389 width=12 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=84 x=150 y=493 width=11 height=13 xoffset=0 yoffset=4 xadvance=11 page=0 chnl=15
+char id=85 x=162 y=421 width=11 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=86 x=126 y=403 width=12 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=87 x=111 y=241 width=17 height=13 xoffset=0 yoffset=4 xadvance=17 page=0 chnl=15
+char id=88 x=139 y=389 width=12 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=89 x=139 y=403 width=12 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=90 x=166 y=405 width=11 height=13 xoffset=0 yoffset=4 xadvance=11 page=0 chnl=15
+char id=91 x=7 y=358 width=4 height=17 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=92 x=182 y=154 width=5 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=93 x=7 y=376 width=4 height=17 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=94 x=95 y=113 width=8 height=7 xoffset=0 yoffset=4 xadvance=8 page=0 chnl=15
+char id=95 x=207 y=22 width=12 height=2 xoffset=-1 yoffset=19 xadvance=10 page=0 chnl=15
+char id=96 x=134 y=448 width=5 height=2 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=97 x=174 y=501 width=10 height=10 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=98 x=168 y=253 width=9 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=99 x=197 y=80 width=9 height=10 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=100 x=176 y=267 width=9 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=101 x=199 y=448 width=10 height=10 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=102 x=170 y=126 width=6 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=103 x=101 y=250 width=9 height=14 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=104 x=186 y=266 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=105 x=183 y=70 width=2 height=13 xoffset=1 yoffset=4 xadvance=4 page=0 chnl=15
+char id=106 x=7 y=394 width=4 height=17 xoffset=-1 yoffset=4 xadvance=4 page=0 chnl=15
+char id=107 x=187 y=252 width=8 height=13 xoffset=1 yoffset=4 xadvance=9 page=0 chnl=15
+char id=108 x=183 y=84 width=2 height=13 xoffset=1 yoffset=4 xadvance=4 page=0 chnl=15
+char id=109 x=196 y=55 width=13 height=10 xoffset=1 yoffset=7 xadvance=15 page=0 chnl=15
+char id=110 x=188 y=157 width=8 height=10 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=111 x=207 y=11 width=10 height=10 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=112 x=102 y=181 width=9 height=14 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=113 x=102 y=196 width=9 height=14 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=114 x=199 y=179 width=6 height=10 xoffset=1 yoffset=7 xadvance=6 page=0 chnl=15
+char id=115 x=197 y=91 width=9 height=10 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=116 x=180 y=196 width=5 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=117 x=190 y=168 width=8 height=10 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=118 x=203 y=66 width=9 height=10 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=119 x=199 y=39 width=13 height=10 xoffset=0 yoffset=7 xadvance=13 page=0 chnl=15
+char id=120 x=210 y=50 width=9 height=10 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=121 x=105 y=211 width=9 height=14 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=122 x=213 y=36 width=9 height=10 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=123 x=0 y=322 width=6 height=17 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=124 x=13 y=340 width=3 height=17 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=125 x=0 y=340 width=6 height=17 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=126 x=12 y=150 width=10 height=3 xoffset=0 yoffset=9 xadvance=11 page=0 chnl=15
+char id=160 x=35 y=36 width=0 height=0 xoffset=0 yoffset=17 xadvance=5 page=0 chnl=15
+char id=161 x=184 y=42 width=2 height=13 xoffset=2 yoffset=8 xadvance=6 page=0 chnl=15
+char id=162 x=24 y=77 width=10 height=17 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=163 x=121 y=150 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=164 x=0 y=502 width=10 height=9 xoffset=0 yoffset=6 xadvance=10 page=0 chnl=15
+char id=165 x=162 y=476 width=11 height=13 xoffset=-1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=166 x=16 y=286 width=3 height=17 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=167 x=25 y=56 width=10 height=17 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=168 x=196 y=66 width=6 height=2 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=169 x=110 y=423 width=14 height=13 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=170 x=135 y=276 width=7 height=6 xoffset=0 yoffset=4 xadvance=7 page=0 chnl=15
+char id=171 x=111 y=255 width=8 height=8 xoffset=1 yoffset=8 xadvance=10 page=0 chnl=15
+char id=172 x=153 y=339 width=9 height=6 xoffset=1 yoffset=8 xadvance=11 page=0 chnl=15
+char id=173 x=206 y=36 width=6 height=2 xoffset=0 yoffset=12 xadvance=6 page=0 chnl=15
+char id=174 x=111 y=392 width=14 height=13 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=175 x=45 y=107 width=12 height=2 xoffset=-1 yoffset=2 xadvance=10 page=0 chnl=15
+char id=176 x=129 y=248 width=5 height=5 xoffset=1 yoffset=4 xadvance=7 page=0 chnl=15
+char id=177 x=218 y=11 width=10 height=10 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=178 x=103 y=455 width=6 height=7 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=179 x=216 y=504 width=6 height=7 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=180 x=140 y=245 width=5 height=2 xoffset=1 yoffset=4 xadvance=6 page=0 chnl=15
+char id=181 x=76 y=453 width=8 height=14 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=182 x=26 y=37 width=10 height=17 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=183 x=134 y=203 width=2 height=2 xoffset=2 yoffset=10 xadvance=6 page=0 chnl=15
+char id=184 x=46 y=368 width=5 height=4 xoffset=0 yoffset=17 xadvance=6 page=0 chnl=15
+char id=185 x=105 y=241 width=5 height=7 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=186 x=115 y=234 width=7 height=6 xoffset=0 yoffset=4 xadvance=7 page=0 chnl=15
+char id=187 x=153 y=421 width=8 height=8 xoffset=1 yoffset=8 xadvance=10 page=0 chnl=15
+char id=188 x=76 y=482 width=15 height=13 xoffset=0 yoffset=4 xadvance=15 page=0 chnl=15
+char id=189 x=76 y=496 width=15 height=13 xoffset=0 yoffset=4 xadvance=15 page=0 chnl=15
+char id=190 x=92 y=482 width=15 height=13 xoffset=0 yoffset=4 xadvance=15 page=0 chnl=15
+char id=191 x=176 y=281 width=9 height=13 xoffset=1 yoffset=8 xadvance=11 page=0 chnl=15
+char id=192 x=24 y=190 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=193 x=36 y=167 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=194 x=39 y=184 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=195 x=23 y=227 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=196 x=23 y=244 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=197 x=44 y=110 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=198 x=101 y=265 width=18 height=13 xoffset=0 yoffset=4 xadvance=18 page=0 chnl=15
+char id=199 x=9 y=210 width=13 height=17 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=200 x=46 y=351 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=201 x=49 y=278 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=202 x=49 y=295 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=203 x=51 y=244 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=204 x=83 y=329 width=4 height=16 xoffset=0 yoffset=1 xadvance=5 page=0 chnl=15
+char id=205 x=77 y=402 width=4 height=16 xoffset=1 yoffset=1 xadvance=5 page=0 chnl=15
+char id=206 x=87 y=69 width=7 height=16 xoffset=-1 yoffset=1 xadvance=5 page=0 chnl=15
+char id=207 x=78 y=368 width=5 height=16 xoffset=0 yoffset=1 xadvance=5 page=0 chnl=15
+char id=208 x=111 y=406 width=14 height=13 xoffset=-1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=209 x=51 y=261 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=210 x=45 y=73 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=211 x=46 y=54 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=212 x=47 y=36 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=213 x=56 y=18 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=214 x=57 y=0 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=215 x=189 y=438 width=9 height=8 xoffset=1 yoffset=7 xadvance=11 page=0 chnl=15
+char id=216 x=108 y=479 width=14 height=13 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=217 x=52 y=218 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=218 x=54 y=178 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=219 x=54 y=195 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=220 x=52 y=442 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=221 x=38 y=244 width=12 height=16 xoffset=0 yoffset=1 xadvance=12 page=0 chnl=15
+char id=222 x=163 y=459 width=11 height=13 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=223 x=121 y=164 width=10 height=13 xoffset=1 yoffset=4 xadvance=11 page=0 chnl=15
+char id=224 x=123 y=178 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=225 x=123 y=192 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=226 x=126 y=206 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=227 x=126 y=220 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=228 x=129 y=234 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=229 x=88 y=155 width=10 height=14 xoffset=0 yoffset=3 xadvance=10 page=0 chnl=15
+char id=230 x=190 y=0 width=16 height=10 xoffset=0 yoffset=7 xadvance=16 page=0 chnl=15
+char id=231 x=105 y=226 width=9 height=14 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=232 x=135 y=248 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=233 x=135 y=262 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=234 x=143 y=276 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=235 x=117 y=63 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=236 x=179 y=42 width=4 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=237 x=180 y=28 width=4 height=13 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=238 x=210 y=448 width=7 height=13 xoffset=-1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=239 x=175 y=140 width=6 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=240 x=118 y=46 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=241 x=186 y=280 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=242 x=119 y=29 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=243 x=120 y=14 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=244 x=121 y=0 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=245 x=117 y=77 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=246 x=117 y=91 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=247 x=88 y=295 width=10 height=7 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=248 x=220 y=22 width=9 height=10 xoffset=1 yoffset=7 xadvance=11 page=0 chnl=15
+char id=249 x=187 y=294 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=250 x=195 y=266 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=251 x=195 y=280 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=252 x=187 y=308 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=253 x=24 y=113 width=9 height=17 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=254 x=24 y=131 width=9 height=17 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=255 x=24 y=149 width=9 height=17 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=256 x=45 y=90 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=257 x=127 y=105 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=258 x=44 y=127 width=14 height=16 xoffset=-1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=259 x=127 y=119 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=260 x=4 y=248 width=14 height=17 xoffset=-1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=261 x=88 y=170 width=10 height=14 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=262 x=12 y=427 width=13 height=16 xoffset=0 yoffset=1 xadvance=13 page=0 chnl=15
+char id=263 x=177 y=295 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=264 x=12 y=444 width=13 height=16 xoffset=0 yoffset=1 xadvance=13 page=0 chnl=15
+char id=265 x=177 y=309 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=266 x=12 y=461 width=13 height=16 xoffset=0 yoffset=1 xadvance=13 page=0 chnl=15
+char id=267 x=150 y=56 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=268 x=12 y=478 width=13 height=16 xoffset=0 yoffset=1 xadvance=13 page=0 chnl=15
+char id=269 x=151 y=42 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=270 x=41 y=201 width=12 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=271 x=140 y=417 width=12 height=13 xoffset=0 yoffset=4 xadvance=11 page=0 chnl=15
+char id=272 x=108 y=493 width=14 height=13 xoffset=-1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=273 x=127 y=133 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=274 x=53 y=390 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=275 x=132 y=147 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=276 x=54 y=368 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=277 x=132 y=161 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=278 x=58 y=351 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=279 x=134 y=175 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=280 x=12 y=78 width=11 height=17 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=281 x=94 y=121 width=10 height=14 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=282 x=59 y=334 width=11 height=16 xoffset=1 yoffset=1 xadvance=12 page=0 chnl=15
+char id=283 x=134 y=189 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=284 x=12 y=495 width=13 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=285 x=34 y=113 width=9 height=17 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=286 x=26 y=427 width=13 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=287 x=35 y=74 width=9 height=17 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=288 x=27 y=374 width=13 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=289 x=36 y=55 width=9 height=17 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=290 x=0 y=40 width=13 height=18 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=291 x=0 y=0 width=9 height=19 xoffset=0 yoffset=2 xadvance=10 page=0 chnl=15
+char id=292 x=60 y=312 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=293 x=78 y=190 width=8 height=16 xoffset=1 yoffset=1 xadvance=10 page=0 chnl=15
+char id=294 x=112 y=375 width=13 height=13 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=295 x=152 y=28 width=9 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=296 x=88 y=51 width=7 height=16 xoffset=-1 yoffset=1 xadvance=5 page=0 chnl=15
+char id=297 x=210 y=462 width=7 height=13 xoffset=-1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=298 x=89 y=34 width=7 height=16 xoffset=-1 yoffset=1 xadvance=5 page=0 chnl=15
+char id=299 x=210 y=476 width=7 height=13 xoffset=-1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=300 x=76 y=436 width=6 height=16 xoffset=0 yoffset=1 xadvance=5 page=0 chnl=15
+char id=301 x=210 y=490 width=7 height=13 xoffset=-1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=302 x=7 y=412 width=4 height=17 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=303 x=7 y=430 width=4 height=17 xoffset=0 yoffset=4 xadvance=4 page=0 chnl=15
+char id=304 x=84 y=380 width=3 height=16 xoffset=1 yoffset=1 xadvance=5 page=0 chnl=15
+char id=305 x=192 y=212 width=3 height=10 xoffset=1 yoffset=7 xadvance=5 page=0 chnl=15
+char id=306 x=140 y=365 width=12 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=307 x=0 y=358 width=6 height=17 xoffset=1 yoffset=4 xadvance=8 page=0 chnl=15
+char id=308 x=75 y=229 width=10 height=16 xoffset=0 yoffset=1 xadvance=9 page=0 chnl=15
+char id=309 x=0 y=376 width=6 height=17 xoffset=-1 yoffset=4 xadvance=4 page=0 chnl=15
+char id=310 x=0 y=78 width=11 height=18 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=311 x=0 y=192 width=8 height=18 xoffset=1 yoffset=4 xadvance=9 page=0 chnl=15
+char id=312 x=197 y=157 width=8 height=10 xoffset=1 yoffset=7 xadvance=9 page=0 chnl=15
+char id=313 x=78 y=156 width=9 height=16 xoffset=1 yoffset=1 xadvance=10 page=0 chnl=15
+char id=314 x=77 y=419 width=4 height=16 xoffset=0 yoffset=1 xadvance=4 page=0 chnl=15
+char id=315 x=0 y=154 width=9 height=18 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=316 x=0 y=230 width=3 height=18 xoffset=0 yoffset=4 xadvance=4 page=0 chnl=15
+char id=317 x=153 y=14 width=9 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=318 x=180 y=210 width=5 height=13 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
+char id=319 x=154 y=0 width=9 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=320 x=183 y=224 width=5 height=13 xoffset=1 yoffset=4 xadvance=6 page=0 chnl=15
+char id=321 x=137 y=203 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=322 x=181 y=14 width=4 height=13 xoffset=0 yoffset=4 xadvance=4 page=0 chnl=15
+char id=323 x=61 y=278 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=324 x=187 y=322 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=325 x=0 y=97 width=11 height=18 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=326 x=88 y=279 width=8 height=15 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=327 x=61 y=295 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=328 x=188 y=336 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=329 x=162 y=490 width=11 height=13 xoffset=-1 yoffset=4 xadvance=11 page=0 chnl=15
+char id=330 x=150 y=349 width=12 height=13 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=331 x=83 y=436 width=8 height=14 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=332 x=44 y=144 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=333 x=137 y=217 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=334 x=51 y=161 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=335 x=140 y=231 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=336 x=59 y=107 width=14 height=16 xoffset=0 yoffset=1 xadvance=14 page=0 chnl=15
+char id=337 x=146 y=245 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=338 x=76 y=468 width=17 height=13 xoffset=1 yoffset=4 xadvance=18 page=0 chnl=15
+char id=339 x=188 y=28 width=17 height=10 xoffset=0 yoffset=7 xadvance=17 page=0 chnl=15
+char id=340 x=27 y=391 width=12 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=341 x=175 y=154 width=6 height=13 xoffset=1 yoffset=4 xadvance=6 page=0 chnl=15
+char id=342 x=10 y=19 width=12 height=18 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=343 x=86 y=226 width=7 height=15 xoffset=0 yoffset=7 xadvance=6 page=0 chnl=15
+char id=344 x=27 y=408 width=12 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=345 x=170 y=56 width=7 height=13 xoffset=0 yoffset=4 xadvance=6 page=0 chnl=15
+char id=346 x=26 y=444 width=12 height=16 xoffset=0 yoffset=1 xadvance=12 page=0 chnl=15
+char id=347 x=150 y=70 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=348 x=26 y=461 width=12 height=16 xoffset=0 yoffset=1 xadvance=12 page=0 chnl=15
+char id=349 x=150 y=84 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=350 x=10 y=172 width=12 height=17 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=351 x=88 y=319 width=9 height=14 xoffset=0 yoffset=7 xadvance=9 page=0 chnl=15
+char id=352 x=26 y=478 width=12 height=16 xoffset=0 yoffset=1 xadvance=12 page=0 chnl=15
+char id=353 x=178 y=340 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=354 x=13 y=59 width=11 height=17 xoffset=0 yoffset=4 xadvance=11 page=0 chnl=15
+char id=355 x=0 y=394 width=6 height=17 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=356 x=53 y=407 width=11 height=16 xoffset=0 yoffset=1 xadvance=11 page=0 chnl=15
+char id=357 x=171 y=42 width=7 height=13 xoffset=0 yoffset=4 xadvance=7 page=0 chnl=15
+char id=358 x=165 y=435 width=11 height=13 xoffset=0 yoffset=4 xadvance=11 page=0 chnl=15
+char id=359 x=188 y=238 width=5 height=13 xoffset=0 yoffset=4 xadvance=5 page=0 chnl=15
+char id=360 x=53 y=424 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=361 x=196 y=294 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=362 x=63 y=235 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=363 x=196 y=308 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=364 x=64 y=212 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=365 x=196 y=322 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=366 x=14 y=38 width=11 height=17 xoffset=1 yoffset=0 xadvance=13 page=0 chnl=15
+char id=367 x=87 y=397 width=8 height=14 xoffset=1 yoffset=3 xadvance=10 page=0 chnl=15
+char id=368 x=63 y=252 width=11 height=16 xoffset=1 yoffset=1 xadvance=13 page=0 chnl=15
+char id=369 x=188 y=350 width=8 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=370 x=23 y=19 width=11 height=17 xoffset=1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=371 x=88 y=334 width=9 height=14 xoffset=1 yoffset=7 xadvance=10 page=0 chnl=15
+char id=372 x=19 y=266 width=17 height=16 xoffset=0 yoffset=1 xadvance=17 page=0 chnl=15
+char id=373 x=112 y=333 width=13 height=13 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=374 x=26 y=495 width=12 height=16 xoffset=0 yoffset=1 xadvance=12 page=0 chnl=15
+char id=375 x=37 y=36 width=9 height=17 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=376 x=39 y=444 width=12 height=16 xoffset=0 yoffset=1 xadvance=12 page=0 chnl=15
+char id=377 x=52 y=459 width=11 height=16 xoffset=0 yoffset=1 xadvance=11 page=0 chnl=15
+char id=378 x=178 y=354 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=379 x=52 y=476 width=11 height=16 xoffset=0 yoffset=1 xadvance=11 page=0 chnl=15
+char id=380 x=178 y=368 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=381 x=52 y=493 width=11 height=16 xoffset=0 yoffset=1 xadvance=11 page=0 chnl=15
+char id=382 x=178 y=382 width=9 height=13 xoffset=0 yoffset=4 xadvance=9 page=0 chnl=15
+char id=383 x=184 y=168 width=5 height=13 xoffset=1 yoffset=4 xadvance=4 page=0 chnl=15
+char id=384 x=146 y=259 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=385 x=112 y=347 width=13 height=13 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=386 x=174 y=419 width=11 height=13 xoffset=1 yoffset=4 xadvance=12 page=0 chnl=15
+char id=387 x=178 y=396 width=9 height=13 xoffset=1 yoffset=4 xadvance=10 page=0 chnl=15
+char id=388 x=153 y=311 width=12 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=389 x=154 y=273 width=10 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=390 x=122 y=361 width=13 height=13 xoffset=0 yoffset=4 xadvance=13 page=0 chnl=15
+char id=391 x=85 y=263 width=15 height=15 xoffset=0 yoffset=2 xadvance=13 page=0 chnl=15
+char id=392 x=184 y=56 width=11 height=12 xoffset=0 yoffset=5 xadvance=9 page=0 chnl=15
+char id=393 x=110 y=455 width=14 height=13 xoffset=-1 yoffset=4 xadvance=13 page=0 chnl=15
+char id=394 x=119 y=437 width=14 height=13 xoffset=0 yoffset=4 xadvance=15 page=0 chnl=15
+char id=395 x=174 y=473 width=11 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=396 x=186 y=410 width=9 height=13 xoffset=0 yoffset=4 xadvance=10 page=0 chnl=15
+char id=397 x=94 y=136 width=10 height=14 xoffset=0 yoffset=7 xadvance=10 page=0 chnl=15
+char id=398 x=175 y=449 width=11 height=13 xoffset=0 yoffset=4 xadvance=12 page=0 chnl=15
+char id=399 x=113 y=309 width=13 height=13 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+kernings count=73
+kerning first=32 second=65 amount=-1
+kerning first=49 second=49 amount=-1
+kerning first=65 second=32 amount=-1
+kerning first=65 second=84 amount=-1
+kerning first=65 second=86 amount=-1
+kerning first=65 second=87 amount=-1
+kerning first=65 second=89 amount=-1
+kerning first=70 second=44 amount=-2
+kerning first=70 second=46 amount=-2
+kerning first=70 second=65 amount=-1
+kerning first=76 second=32 amount=-1
+kerning first=76 second=84 amount=-1
+kerning first=76 second=86 amount=-1
+kerning first=76 second=87 amount=-1
+kerning first=76 second=89 amount=-1
+kerning first=76 second=121 amount=-1
+kerning first=80 second=44 amount=-2
+kerning first=80 second=46 amount=-2
+kerning first=80 second=65 amount=-1
+kerning first=84 second=44 amount=-2
+kerning first=84 second=45 amount=-1
+kerning first=84 second=46 amount=-2
+kerning first=84 second=58 amount=-2
+kerning first=84 second=59 amount=-2
+kerning first=84 second=65 amount=-1
+kerning first=84 second=97 amount=-2
+kerning first=84 second=99 amount=-2
+kerning first=84 second=101 amount=-2
+kerning first=84 second=105 amount=-1
+kerning first=84 second=111 amount=-2
+kerning first=84 second=114 amount=-1
+kerning first=84 second=115 amount=-2
+kerning first=84 second=117 amount=-1
+kerning first=84 second=119 amount=-1
+kerning first=84 second=121 amount=-1
+kerning first=86 second=44 amount=-2
+kerning first=86 second=45 amount=-1
+kerning first=86 second=46 amount=-2
+kerning first=86 second=58 amount=-1
+kerning first=86 second=59 amount=-1
+kerning first=86 second=65 amount=-1
+kerning first=86 second=97 amount=-1
+kerning first=86 second=101 amount=-1
+kerning first=86 second=111 amount=-1
+kerning first=86 second=114 amount=-1
+kerning first=86 second=117 amount=-1
+kerning first=86 second=121 amount=-1
+kerning first=87 second=44 amount=-1
+kerning first=87 second=46 amount=-1
+kerning first=87 second=65 amount=-1
+kerning first=87 second=97 amount=-1
+kerning first=89 second=44 amount=-2
+kerning first=89 second=45 amount=-2
+kerning first=89 second=46 amount=-2
+kerning first=89 second=58 amount=-1
+kerning first=89 second=59 amount=-1
+kerning first=89 second=65 amount=-1
+kerning first=89 second=97 amount=-1
+kerning first=89 second=101 amount=-2
+kerning first=89 second=105 amount=-1
+kerning first=89 second=111 amount=-2
+kerning first=89 second=112 amount=-1
+kerning first=89 second=113 amount=-2
+kerning first=89 second=117 amount=-1
+kerning first=89 second=118 amount=-1
+kerning first=114 second=44 amount=-1
+kerning first=114 second=46 amount=-1
+kerning first=118 second=44 amount=-1
+kerning first=118 second=46 amount=-1
+kerning first=119 second=44 amount=-1
+kerning first=119 second=46 amount=-1
+kerning first=121 second=44 amount=-1
+kerning first=121 second=46 amount=-1
+kernsmith version="0.24.0" variants="shadow"
+gum ranges="32-126,160-255,256-399"

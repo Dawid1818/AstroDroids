@@ -1,5 +1,69 @@
 {
   "UserEvents": {
-    "35a4a73f54888938fe153e292bc5717227e7b35295fc93f5c2f5d6260dc8910a": []
+    "35a4a73f54888938fe153e292bc5717227e7b35295fc93f5c2f5d6260dc8910a": [
+      {
+        "NewName": "SettingsScreenGum1",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 0,
+        "TimestampUtc": "2026-12-20T15:06:01.9221687Z"
+      },
+      {
+        "NewName": "CreditsScreenGum",
+        "OldName": "SettingsScreenGum1",
+        "ElementType": "Screens",
+        "EventType": 2,
+        "TimestampUtc": "2026-12-20T15:06:08.0647747Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "CreditsScreenGum.Controls/ButtonGlow GraphicsBtn in CreditsScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-12-20T15:12:08.0740718Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "CreditsScreenGum.Controls/ButtonGlow AudioBtn in CreditsScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-12-20T15:12:09.7923212Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "CreditsScreenGum.Controls/ButtonGlow ControlsBtn in CreditsScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-12-20T15:12:11.915327Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "CreditsScreenGum.Custom/HorizontalList LanguageList in CreditsScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-12-20T15:12:13.5762163Z"
+      },
+      {
+        "NewName": "CreditsScreenGum.Header",
+        "OldName": null,
+        "ElementType": "Screens",
+        "EventType": 5,
+        "TimestampUtc": "2026-12-20T15:13:48.2533493Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "CreditsScreenGum.Container ButtonContainer in CreditsScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-12-20T16:28:26.4941835Z"
+      },
+      {
+        "NewName": null,
+        "OldName": "CreditsScreenGum.Controls/ButtonGlow BackBtn in CreditsScreenGum",
+        "ElementType": "Screens",
+        "EventType": 6,
+        "TimestampUtc": "2026-12-20T16:28:28.960621Z"
+      }
+    ]
   }
 }

@@ -12,15 +12,20 @@ using GumRuntime;
 using RenderingLibrary.Graphics;
 using System.Linq;
 namespace AstroDroids.Screens;
+[global::Gum.DataTypes.GumElement("SettingsScreenGum")]
 partial class SettingsScreenGum : global::Gum.Forms.Controls.FrameworkElement
 {
+    #if UNITY_5_3_OR_NEWER && !GUM_NO_UNITY_ENGINE
+    [UnityEngine.RuntimeInitializeOnLoadMethod(UnityEngine.RuntimeInitializeLoadType.SubsystemRegistration)]
+    #else
     [System.Runtime.CompilerServices.ModuleInitializer]
+    #endif
     public static void RegisterRuntimeType()
     {
         var template = new global::Gum.Forms.VisualTemplate((vm, createForms) =>
         {
             var visual = new global::Gum.GueDeriving.ContainerRuntime();
-            var element = ObjectFinder.Self.GetElementSave("SettingsScreenGum") ?? throw new System.InvalidOperationException("Could not find an element named SettingsScreenGum - did you forget to load a Gum project?");
+            var element = ObjectFinder.Self.GetRequiredElementSave("SettingsScreenGum");
             element.SetGraphicalUiElement(visual, RenderingLibrary.SystemManagers.Default);
             if(createForms) visual.FormsControlAsObject = new SettingsScreenGum(visual);
             visual.Width = 0;
@@ -89,11 +94,11 @@ partial class SettingsScreenGum : global::Gum.Forms.Controls.FrameworkElement
     {
         base.ReactToVisualChanged();
         ButtonContainer = this.Visual?.GetGraphicalUiElementByName("ButtonContainer") as global::Gum.GueDeriving.ContainerRuntime;
-        ControlsBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonGlow>(this.Visual,"ControlsBtn");
-        AudioBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonGlow>(this.Visual,"AudioBtn");
-        GraphicsBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonGlow>(this.Visual,"GraphicsBtn");
-        LanguageList = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<HorizontalList>(this.Visual,"LanguageList");
-        BackBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.TryGetFrameworkElementByName<ButtonGlow>(this.Visual,"BackBtn");
+        ControlsBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonGlow>(this.Visual,"ControlsBtn");
+        AudioBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonGlow>(this.Visual,"AudioBtn");
+        GraphicsBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonGlow>(this.Visual,"GraphicsBtn");
+        LanguageList = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<HorizontalList>(this.Visual,"LanguageList");
+        BackBtn = global::Gum.Forms.GraphicalUiElementFormsExtensions.FindFormsControl<ButtonGlow>(this.Visual,"BackBtn");
         Enter = this.Visual.GetAnimation("Enter");
         Leave = this.Visual.GetAnimation("Leave");
         CustomInitialize();
