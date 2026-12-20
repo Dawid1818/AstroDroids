@@ -14,7 +14,7 @@ namespace AstroDroids.Entities.Hostile
 {
     public class MineDeployer : Enemy
     {
-        public float t = 0f;
+        float t = 0f;
 
         Texture2D texture;
 

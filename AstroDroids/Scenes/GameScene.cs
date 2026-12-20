@@ -491,7 +491,7 @@ namespace AstroDroids.Scenes
 
             World.StartWaves();
         }
-
+        
         IEnumerator gameOverSequence()
         {
             ui.MissionStatusContainer.Visible = true;
@@ -524,7 +524,7 @@ namespace AstroDroids.Scenes
         IEnumerator missionFinishedSequence()
         {
             bool nextLevel = false;
-            SoundManager.PlayMusic("ZeroRanger - Hyyeeaaaarh", false);
+            SoundManager.PlayMusic("Sci-fi Puzzle Clear (Jingle)", false);
             ui.MissionStatusContainer.Visible = true;
 
             if (!LevelManager.Playtesting && GameStateManager.GetLevels().Count - 1 > GameStateManager.GetLevelIndex())
@@ -539,25 +539,39 @@ namespace AstroDroids.Scenes
             }
             ui.Visual.PlayAnimation(ui.ShowMissionStatus);
 
-            yield return new WaitUntil(() => ui.Visual.AnimationController.IsStopped && SoundManager.CurrentMusic == "ZeroRanger - Hyyeeaaaarh" && SoundManager.IsMusicStopped);
+            yield return new WaitUntil(() => ui.Visual.AnimationController.IsStopped && SoundManager.CurrentMusic == "Sci-fi Puzzle Clear (Jingle)" && SoundManager.IsMusicStopped);
 
             yield return new WaitForSeconds(2f);
 
+            var missionType = GameStateManager.GetMissionType();
+            
             if (!nextLevel)
             {
-                if (!LevelManager.Playtesting && GameStateManager.GetMissionType() == MissionType.Story)
+                if (!LevelManager.Playtesting)
                 {
-                    GameStateManager.SetVictory(true);
-                    SaveManager.curSave.FinishedStory = true;
-                    if (SaveManager.curSave.Scores.Count == 0 || SaveManager.curSave.Scores.Last().Score < GameStateManager.GetScore() || SaveManager.curSave.Scores.Count < 10)
+                    if (missionType == MissionType.Story)
                     {
-                        Highscore(true);
+                        GameStateManager.SetVictory(true);
+                        SaveManager.curSave.FinishedStory = true;
+                        if (SaveManager.curSave.Scores.Count == 0 || SaveManager.curSave.Scores.Last().Score < GameStateManager.GetScore() || SaveManager.curSave.Scores.Count < 10)
+                        {
+                            Highscore(true);
+                        }
+                        else
+                        {
+                            Highscore(false);
+                        }
+                        GameStateManager.ClearState();
+                    }
+                    else if (missionType == MissionType.BossRush)
+                    {
+                        GameStateManager.SetVictory(true);
+                        Highscore(false);
                     }
                     else
                     {
-                        Highscore(false);
+                        SaveAndQuit();
                     }
-                    GameStateManager.ClearState();
                 }
                 else
                 {
@@ -566,7 +580,7 @@ namespace AstroDroids.Scenes
             }
             else
             {
-                if (GameStateManager.GetMissionType() == MissionType.Story)
+                if (missionType == MissionType.Story)
                 {
                     SaveManager.curSave.ReachedLevel = System.Math.Max(SaveManager.curSave.ReachedLevel, GameStateManager.GetLevelIndex());
                     GameStateManager.SaveState();

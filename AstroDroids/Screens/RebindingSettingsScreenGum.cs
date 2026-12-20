@@ -73,18 +73,11 @@ namespace AstroDroids.Screens
                     Keys[] pressed = InputSystem.GetAllPressedKeys();
                     if (pressed.Length > 0)
                     {
-                        foreach (var item in pressed)
-                        {
-                            if (InputSystem.GetKeyDown(item))
-                            {
-                                rebindingWith.ActionBinding.KeyboardKey = item;
-                                rebindingWith.StopRebinding();
-                                rebindingWith = null;
-                                InputSystem.AddUIKeys();
-                                InputSystem.EnableUIMouse();
-                                break;
-                            }
-                        }
+                        rebindingWith.ActionBinding.KeyboardKey = pressed[0];
+                        rebindingWith.StopRebinding();
+                        rebindingWith = null;
+                        InputSystem.AddUIKeys();
+                        InputSystem.EnableUIMouse();
                     }
                 }
                 else

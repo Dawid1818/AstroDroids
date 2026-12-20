@@ -8,7 +8,6 @@ using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 using MonoSound;
 using System;
-using System.Runtime.InteropServices;
 using System.Threading;
 
 namespace AstroDroids
@@ -22,8 +21,6 @@ namespace AstroDroids
 
         public static Random rnd { get; private set; } = new Random();
 
-        [DllImport("SDL2.dll", CallingConvention = CallingConvention.Cdecl)]
-        public static extern void SDL_MaximizeWindow(IntPtr window);
         CancellationTokenSource cancelLoadSource;
 
         public AstroDroidsGame()
@@ -46,9 +43,6 @@ namespace AstroDroids
             base.Initialize();
 
             NativeErrorHandler.Setup();
-
-            //Window.Position = new Point(0, 0);
-            //SDL_MaximizeWindow(Window.Handle);
         }
 
         protected override void LoadContent()
@@ -57,19 +51,13 @@ namespace AstroDroids
             TextureManager.Initialize(this);
             Screen.Initialize(this);
             SettingsManager.Initialize(this);
-            //SoundManager.Initialize(this);
             GameDatabase.Initialize();
             LevelManager.Initialize();
             TransitionManager.Initialize();
             SaveManager.Initialize();
 
-            //SceneManager.SetScene(new GameScene());
-            //SceneManager.SetScene(new LevelEditorScene());
-            //SceneManager.SetScene(new ShipEditorScene());
-            //SceneManager.SetScene(new MainMenuScene());
             SceneManager.SetScene(new LoadingScene(cancelLoadSource.Token));
-        }
-
+        }        
         protected override void Update(GameTime gameTime)
         {
             if (IsActive)

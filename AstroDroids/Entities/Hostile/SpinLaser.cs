@@ -191,31 +191,31 @@ namespace AstroDroids.Entities.Hostile
                     }
                     break;
                 case SpinLaserState.Spinning:
-                    chargeEffectEntity.effect.AutoTrigger = true;
-                    waitTimer += (float)gameTime.ElapsedGameTime.TotalSeconds;
-
-                    if (warning != null)
                     {
+                        chargeEffectEntity.effect.AutoTrigger = true;
+                        waitTimer += (float)gameTime.ElapsedGameTime.TotalSeconds;
+
                         Vector2 forwardPoint = GameHelper.RotateAroundPoint(Transform.Position + new Vector2(texture.Width / 2f, 0), Transform.Position, angle);
-
-                        warning.Transform.Position = forwardPoint;
-                    }
-
-                    if (waitTimer >= 1f)
-                    {
-                        Vector2 forwardPoint = GameHelper.RotateAroundPoint(Transform.Position + new Vector2(texture.Width / 2f, 0), Transform.Position, angle);
-
-                        Scene.World.AddProjectile(new SpinLaserBeam(forwardPoint, (float)angle), true);
 
                         if (warning != null)
                         {
-                            Scene.World.RemoveWarning(warning);
-                            warning = null;
+                            warning.Transform.Position = forwardPoint;
                         }
 
-                        waitTimer = 1f;
-                        state = SpinLaserState.StoppingSpin;
-                        chargeEffectEntity.effect.AutoTrigger = false;
+                        if (waitTimer >= 1f)
+                        {
+                            Scene.World.AddProjectile(new SpinLaserBeam(forwardPoint, (float)angle), true);
+
+                            if (warning != null)
+                            {
+                                Scene.World.RemoveWarning(warning);
+                                warning = null;
+                            }
+
+                            waitTimer = 1f;
+                            state = SpinLaserState.StoppingSpin;
+                            chargeEffectEntity.effect.AutoTrigger = false;
+                        }
                     }
                     break;
                 case SpinLaserState.StoppingSpin:

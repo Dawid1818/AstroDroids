@@ -1,6 +1,5 @@
 ﻿using AstroDroids.Coroutines;
 using AstroDroids.Entities.Friendly;
-using AstroDroids.Entities.Hostile.Bosses;
 using AstroDroids.Graphics;
 using AstroDroids.Helpers;
 using AstroDroids.Managers;
@@ -65,7 +64,7 @@ namespace AstroDroids.Entities.Hostile
         {
             base.Destroyed();
 
-            if(fireLoop != null)
+            if (fireLoop != null)
             {
                 Scene.World.StopCoroutine(fireLoop);
                 fireLoop = null;
@@ -77,7 +76,7 @@ namespace AstroDroids.Entities.Hostile
                 behavior = null;
             }
 
-            if(projectile != null)
+            if (projectile != null)
             {
                 float angle = MathHelper.ToRadians(90);
                 Player player = Scene.World.GetRandomPlayer();
@@ -163,7 +162,7 @@ namespace AstroDroids.Entities.Hostile
 
         IEnumerator Behavior()
         {
-            while(true)
+            while (true)
             {
                 yield return new WaitUntil(() => Intersects(Scene.World.Bounds));
 

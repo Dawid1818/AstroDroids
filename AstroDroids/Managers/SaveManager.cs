@@ -1,4 +1,5 @@
 ﻿using AstroDroids.Data;
+using AstroDroids.Helpers;
 using System;
 using System.IO;
 
@@ -47,16 +48,9 @@ namespace AstroDroids.Managers
 
         public static void LoadGame()
         {
-            FileStream str = new FileStream(Path.Combine(DataDir, "Save.adsave"), FileMode.Open);
-
             SaveData copy = new SaveData();
 
-            using (BinaryReader reader = new BinaryReader(str))
-            {
-                copy.Load(reader, 0);
-            }
-
-            str.Close();
+            FileSaver.RestoreObject(copy, Path.Combine(DataDir, "Save.adsave"));
 
             curSave = copy;
         }

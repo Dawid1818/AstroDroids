@@ -98,32 +98,25 @@ namespace AstroDroids.Entities.Friendly
                 //Player movement
                 Vector2 movement = Vector2.Zero;
 
-                //Angle = MathHelper.ToRadians(180);
-                //Angle += 0.01f;
-
                 float actualSpeed = InputSystem.IsActionHeld(GameAction.Focus) ? speed / 2f : speed;
 
                 if (InputSystem.IsActionHeld(GameAction.Up))
                 {
-                    //movement.Y -= actualSpeed;
                     movement.Y -= 1;
                 }
 
                 if (InputSystem.IsActionHeld(GameAction.Down))
                 {
-                    //movement.Y += actualSpeed;
                     movement.Y += 1;
                 }
 
                 if (InputSystem.IsActionHeld(GameAction.Left))
                 {
-                    //movement.X -= actualSpeed;
                     movement.X -= 1;
                 }
 
                 if (InputSystem.IsActionHeld(GameAction.Right))
                 {
-                    //movement.X += actualSpeed;
                     movement.X += 1;
                 }
 

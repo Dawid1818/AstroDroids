@@ -40,10 +40,6 @@ namespace AstroDroids.Gameplay
             CurrentMissionProgress = new MissionProgress() { Type = mission.Type, LevelIndex = levelIndex };
             CurrentMission = mission;
 
-            //Lives = 3;
-            //Score = 0;
-            //Firepower = 1;
-            //CurrentWeapon = 0;
             lastWavePowerupSpawnedOn = -1;
             timeSinceLastPowerup = 20f;
             Weapons = new List<Weapon>();

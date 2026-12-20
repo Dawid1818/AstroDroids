@@ -8,6 +8,7 @@
       "Screens/ContinueScreenGum",
       "Screens/ControlsSettingsScreenGum",
       "Screens/ControlsSettingsScreenGum/ButtonContainer",
+      "Screens/GamemodeScreenGum",
       "Screens/GameScreenGum",
       "Screens/GameScreenGum/ScorePanel",
       "Screens/GameScreenGum/MessageBox",

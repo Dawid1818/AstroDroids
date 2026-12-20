@@ -1,12 +1,9 @@
-﻿using Microsoft.Xna.Framework;
-using MonoGame.Extended;
-
-namespace AstroDroids.Entities
+﻿namespace AstroDroids.Entities
 {
     public class AliveEntity : CollidableEntity
     {
-        float StartingHealth;
-        float Health;
+        private float StartingHealth;
+        private float Health;
 
         public virtual bool CanBeDamaged { get; protected set; } = true;
 
@@ -33,8 +30,8 @@ namespace AstroDroids.Entities
                 return;
 
             Health -= damage;
-            
-            if(Health <= 0)
+
+            if (Health <= 0)
             {
                 Destroyed();
             }
@@ -42,7 +39,7 @@ namespace AstroDroids.Entities
 
         public virtual void Destroyed()
         {
-            
+
         }
     }
 }

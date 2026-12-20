@@ -60,7 +60,7 @@ namespace AstroDroids.Managers
             RegisterMission(MissionType.Story, new GameMission() { Name = "Story", Type = MissionType.Story, LevelNames = { "Level1", "Level2", "Level3", "Level4", "Level5" } });
             RegisterMission(MissionType.BossRush, new GameMission() { Name = "BossRush", Type = MissionType.BossRush, LevelNames = { "BossRush" } });
 
-            RegisterMusic(0, "ZeroRanger - For Your Security"); //boss rush music
+            RegisterMusic(0, "space_battle_bpm130"); //boss rush music
             RegisterMusic(1, "Industria"); //level music
             RegisterMusic(2, "space_boss_battle_bpm175"); //boss fight music
             RegisterMusic(3, "frozenjam-seamlessloop"); //level 1 music

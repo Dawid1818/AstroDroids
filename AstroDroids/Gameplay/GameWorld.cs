@@ -219,7 +219,7 @@ namespace AstroDroids.Gameplay
 
             ongoingWaves--;
         }
-
+        
         IEnumerator SpawnEnemies(EnemySpawner spawner)
         {
             if (spawner.InitialDelay > 0)
@@ -234,10 +234,7 @@ namespace AstroDroids.Gameplay
 
                 if (spawner.HasPath)
                 {
-                    //var flattened = GameHelper.FlattenComposite(spawner.Path.Decompose().Cast<CatmullRomPath>().ToList());
-
                     enemy.PathManager = new PathManager(spawner.Path, spawner.PathSpeed);
-                    //enemy.PathManager = new PathManager(flattened, spawner.PathSpeed);
                     enemy.PathManager.Loop = spawner.PathLoop;
                     enemy.PathManager.MinPath = spawner.MinPath;
                 }
@@ -609,6 +606,7 @@ namespace AstroDroids.Gameplay
             if (addAtBeginning)
             {
                 Enemies.Insert(0, enemy);
+                AllCollidables.Add(enemy);
             }
             else
             {

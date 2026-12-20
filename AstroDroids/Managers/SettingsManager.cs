@@ -1,5 +1,6 @@
 ﻿using AstroDroids.Data;
 using AstroDroids.Graphics;
+using AstroDroids.Helpers;
 using AstroDroids.Input;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -12,7 +13,7 @@ namespace AstroDroids.Managers
 {
     public class SettingsManager
     {
-        public static string DataDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "AstroDroids");
+        static string DataDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "AstroDroids");
         const string Filename = "Settings.adsettings";
 
         public static SettingsData curSettings { get; private set; }
@@ -74,16 +75,9 @@ namespace AstroDroids.Managers
 
         public static void Load()
         {
-            FileStream str = new FileStream(Path.Combine(DataDir, Filename), FileMode.Open);
-
             SettingsData copy = new SettingsData();
 
-            using (BinaryReader reader = new BinaryReader(str))
-            {
-                copy.Load(reader, 0);
-            }
-
-            str.Close();
+            FileSaver.RestoreObject(copy, Path.Combine(DataDir, Filename));
 
             curSettings = copy;
 
